@@ -1,0 +1,1201 @@
+Codigo,Cliente,Regiao,Categoria,Cadastro
+HG-00001,Renata Carvalho Freitas,Norte,Residencial,2021-10-10
+HG-00002,Sílvia Machado Carvalho,Norte,Residencial,2013-08-22
+HG-00003,Vinícius Moreira Oliveira,Leste,Residencial,2014-07-21
+HG-00004,Beatriz Dias Martins,Sul,Residencial,2016-12-10
+HG-00005,Hotel Vieira,Centro,Comercial,2020-08-25
+HG-00006,Laticínios Teixeira Ltda.,Oeste,Industrial,2017-08-18
+HG-00007,Eduardo Teixeira Freitas,Leste,Residencial,2023-01-08
+HG-00008,Centro Comunitário Teixeira Pereira,Norte,Pública,2011-05-12
+HG-00009,Patrícia Santana Vieira,Sul,Residencial,2025-03-12
+HG-00010,Papelaria Ribeiro,Sul,Comercial,2024-01-26
+HG-00011,Clínica Lima,Leste,Comercial,2019-03-07
+HG-00012,Gabriel Fernandes Ramos,Norte,Residencial,2026-06-23
+HG-00013,Larissa Cardoso Fernandes,Oeste,Residencial,2014-01-08
+HG-00014,Ana Moreira Dias,Oeste,Residencial,2011-01-09
+HG-00015,Vinícius Teixeira Costa,Leste,Residencial,2011-01-13
+HG-00016,Farmácia Martins,Sul,Comercial,2010-05-19
+HG-00017,Otávio Campos Batista,Leste,Residencial,2026-08-09
+HG-00018,Eduardo Rocha Melo,Norte,Residencial,2019-08-27
+HG-00019,Juliana Mendes Santana,Norte,Residencial,2022-07-08
+HG-00020,Cerâmica Barbosa Ltda.,Norte,Industrial,2019-11-20
+HG-00021,Igor Costa Duarte,Leste,Residencial,2009-10-06
+HG-00022,Igor Farias Moreira,Centro,Residencial,2026-08-18
+HG-00023,Thiago Farias Melo,Oeste,Residencial,2012-10-21
+HG-00024,Natália Cardoso Santana,Centro,Residencial,2015-11-23
+HG-00025,Oficina Moreira,Leste,Comercial,2020-08-15
+HG-00026,Leonardo Costa Carvalho,Norte,Residencial,2009-05-10
+HG-00027,Vinícius Farias Carvalho,Sul,Residencial,2015-01-21
+HG-00028,Ana Lima Campos,Centro,Residencial,2009-04-14
+HG-00029,Eduardo Andrade Martins,Sul,Residencial,2026-05-25
+HG-00030,Mateus Barbosa Pereira,Sul,Residencial,2023-02-28
+HG-00031,Oficina Nogueira,Oeste,Comercial,2017-10-17
+HG-00032,Mercado Machado,Sul,Comercial,2008-06-15
+HG-00033,Camila Mendes Fernandes,Norte,Residencial,2010-10-26
+HG-00034,Rodrigo Martins Andrade,Sul,Residencial,2013-05-14
+HG-00035,Igor Freitas Costa,Centro,Residencial,2025-08-22
+HG-00036,Thiago Andrade Lopes,Norte,Residencial,2022-01-21
+HG-00037,Vinícius Farias Barbosa,Norte,Residencial,2026-04-17
+HG-00038,Camila Gomes Teixeira,Centro,Residencial,2016-12-13
+HG-00039,Luciana Nogueira Freitas,Sul,Residencial,2022-04-15
+HG-00040,Isabela Teixeira Martins,Leste,Residencial,2008-02-13
+HG-00041,Têxtil Ramos Ltda.,Leste,Industrial,2013-12-11
+HG-00042,João Carvalho Andrade,Centro,Residencial,2026-09-11
+HG-00043,Daniela Duarte Carvalho,Leste,Residencial,2014-12-17
+HG-00044,Marcelo Fernandes Duarte,Sul,Residencial,2016-09-18
+HG-00045,Rodrigo Almeida Teixeira,Oeste,Residencial,2008-08-29
+HG-00046,Beatriz Dias Duarte,Centro,Residencial,2009-06-05
+HG-00047,Larissa Ferreira Dias,Leste,Residencial,2024-04-18
+HG-00048,Eduardo Lima Martins,Norte,Residencial,2019-08-22
+HG-00049,Otávio Moreira Santana,Oeste,Residencial,2025-06-13
+HG-00050,Mateus Freitas Duarte,Sul,Residencial,2024-03-26
+HG-00051,Mateus Vieira Pereira,Norte,Residencial,2023-06-16
+HG-00052,Restaurante Moreira,Oeste,Comercial,2022-09-24
+HG-00053,Natália Ribeiro Lopes,Centro,Residencial,2017-12-19
+HG-00054,Natália Lopes Freitas,Sul,Residencial,2020-11-18
+HG-00055,Natália Pereira Andrade,Leste,Residencial,2019-02-04
+HG-00056,Papelaria Ferreira,Oeste,Comercial,2008-03-27
+HG-00057,Natália Lima Costa,Sul,Residencial,2008-11-03
+HG-00058,Mateus Correia Lopes,Leste,Residencial,2021-12-20
+HG-00059,Ana Cardoso Fernandes,Centro,Residencial,2018-05-24
+HG-00060,Daniela Duarte Martins,Norte,Residencial,2014-01-28
+HG-00061,Cerâmica Barbosa Ltda.,Sul,Industrial,2015-02-16
+HG-00062,Mateus Lima Vieira,Norte,Residencial,2018-10-12
+HG-00063,Papelaria Lima,Sul,Comercial,2021-01-17
+HG-00064,Vinícius Ramos Campos,Centro,Residencial,2019-09-19
+HG-00065,Natália Vieira Melo,Centro,Residencial,2011-11-29
+HG-00066,João Oliveira Carvalho,Norte,Residencial,2019-05-24
+HG-00067,Hotel Costa,Sul,Comercial,2022-08-06
+HG-00068,Gabriel Fernandes Dias,Oeste,Residencial,2008-10-09
+HG-00069,Fernanda Martins Farias,Norte,Residencial,2011-10-10
+HG-00070,Gabriel Batista Farias,Centro,Residencial,2008-08-25
+HG-00071,Tatiane Nogueira Cardoso,Norte,Residencial,2019-05-26
+HG-00072,Diego Almeida Batista,Sul,Residencial,2008-08-18
+HG-00073,Rodrigo Fernandes Cardoso,Norte,Residencial,2022-11-03
+HG-00074,Biblioteca Ferreira Nogueira,Centro,Pública,2026-05-30
+HG-00075,Thiago Martins Rocha,Norte,Residencial,2026-09-30
+HG-00076,Igor Duarte Correia,Centro,Residencial,2017-08-06
+HG-00077,Marcelo Dias Lopes,Sul,Residencial,2018-04-27
+HG-00078,Mercado Moreira,Centro,Comercial,2018-03-24
+HG-00079,Leonardo Batista Melo,Sul,Residencial,2019-10-14
+HG-00080,Padaria Carvalho,Norte,Comercial,2018-02-23
+HG-00081,Thiago Oliveira Santana,Norte,Residencial,2010-05-11
+HG-00082,Beatriz Duarte Lima,Oeste,Residencial,2015-07-06
+HG-00083,Larissa Martins Teixeira,Sul,Residencial,2019-07-13
+HG-00084,Hotel Melo,Sul,Comercial,2025-03-29
+HG-00085,Thiago Teixeira Oliveira,Sul,Residencial,2008-10-05
+HG-00086,Larissa Costa Machado,Centro,Residencial,2021-01-06
+HG-00087,Patrícia Duarte Correia,Leste,Residencial,2018-04-04
+HG-00088,Renata Correia Carvalho,Norte,Residencial,2013-11-21
+HG-00089,Patrícia Duarte Lopes,Centro,Residencial,2008-10-24
+HG-00090,Bruno Correia Rocha,Centro,Residencial,2012-04-05
+HG-00091,Marcelo Teixeira Batista,Sul,Residencial,2008-02-29
+HG-00092,Leonardo Barbosa Teixeira,Leste,Residencial,2019-08-03
+HG-00093,Camila Gomes Vieira,Sul,Residencial,2013-06-07
+HG-00094,Daniela Ramos Oliveira,Norte,Residencial,2011-09-10
+HG-00095,Luciana Mendes Pereira,Norte,Residencial,2009-08-31
+HG-00096,Thiago Costa Gomes,Leste,Residencial,2010-08-03
+HG-00097,Vanessa Oliveira Cardoso,Leste,Residencial,2015-12-26
+HG-00098,Larissa Andrade Lima,Centro,Residencial,2021-05-03
+HG-00099,Ana Farias Martins,Oeste,Residencial,2021-03-25
+HG-00100,Vinícius Teixeira Duarte,Norte,Residencial,2021-09-30
+HG-00101,Leonardo Dias Ramos,Centro,Residencial,2016-07-19
+HG-00102,Eduardo Almeida Rocha,Sul,Residencial,2026-03-22
+HG-00103,Oficina Lopes,Oeste,Comercial,2017-03-16
+HG-00104,Diego Melo Duarte,Centro,Residencial,2014-08-09
+HG-00105,Mateus Pereira Freitas,Sul,Residencial,2026-08-05
+HG-00106,Mariana Pereira Ferreira,Centro,Residencial,2018-02-21
+HG-00107,Isabela Martins Barbosa,Leste,Residencial,2010-10-21
+HG-00108,Camila Oliveira Vieira,Leste,Residencial,2017-04-14
+HG-00109,Otávio Machado Moreira,Norte,Residencial,2019-10-16
+HG-00110,Paulo Nogueira Gomes,Norte,Residencial,2011-12-03
+HG-00111,Helena Pereira Teixeira,Sul,Residencial,2020-03-25
+HG-00112,João Carvalho Correia,Leste,Residencial,2022-04-06
+HG-00113,Larissa Carvalho Ramos,Norte,Residencial,2009-06-27
+HG-00114,Renata Dias Santana,Centro,Residencial,2020-06-08
+HG-00115,Mercado Mendes,Norte,Comercial,2018-06-16
+HG-00116,Laticínios Carvalho Ltda.,Sul,Industrial,2009-05-28
+HG-00117,Thiago Batista Rocha,Sul,Residencial,2026-04-04
+HG-00118,Rodrigo Lima Gomes,Norte,Residencial,2011-03-06
+HG-00119,Rodrigo Martins Lima,Centro,Residencial,2009-09-13
+HG-00120,Mateus Cardoso Lima,Norte,Residencial,2021-07-25
+HG-00121,Bruno Ramos Lima,Sul,Residencial,2024-07-24
+HG-00122,Farmácia Lima,Centro,Comercial,2014-12-25
+HG-00123,Isabela Gomes Almeida,Leste,Residencial,2017-02-07
+HG-00124,Diego Santana Oliveira,Leste,Residencial,2020-10-08
+HG-00125,Paulo Almeida Moreira,Norte,Residencial,2017-04-09
+HG-00126,Camila Andrade Machado,Sul,Residencial,2014-09-23
+HG-00127,Restaurante Lima,Norte,Comercial,2009-02-11
+HG-00128,Camila Santana Carvalho,Centro,Residencial,2013-02-22
+HG-00129,Carlos Campos Carvalho,Sul,Residencial,2020-08-07
+HG-00130,Patrícia Machado Ramos,Sul,Residencial,2011-05-10
+HG-00131,Camila Duarte Pereira,Centro,Residencial,2017-11-22
+HG-00132,Marcelo Dias Almeida,Norte,Residencial,2024-08-09
+HG-00133,Mateus Dias Ferreira,Centro,Residencial,2012-05-02
+HG-00134,Rafael Campos Nogueira,Leste,Residencial,2010-01-29
+HG-00135,Natália Freitas Fernandes,Leste,Residencial,2010-06-30
+HG-00136,Papelaria Campos,Norte,Comercial,2020-05-21
+HG-00137,Leonardo Correia Oliveira,Norte,Residencial,2011-12-29
+HG-00138,Embalagens Teixeira Ltda.,Centro,Industrial,2015-09-28
+HG-00139,Padaria Freitas,Sul,Comercial,2016-10-21
+HG-00140,Mercado Carvalho,Norte,Comercial,2015-02-03
+HG-00141,Carlos Costa Batista,Centro,Residencial,2022-09-02
+HG-00142,Mateus Almeida Andrade,Norte,Residencial,2019-03-11
+HG-00143,Biblioteca Ramos Mendes,Centro,Pública,2018-12-16
+HG-00144,Patrícia Batista Mendes,Leste,Residencial,2019-10-09
+HG-00145,Beatriz Pereira Cardoso,Leste,Residencial,2008-11-19
+HG-00146,Eduardo Teixeira Pereira,Norte,Residencial,2017-06-24
+HG-00147,João Ferreira Lopes,Norte,Residencial,2019-10-31
+HG-00148,Fernanda Farias Pereira,Norte,Residencial,2024-11-03
+HG-00149,Daniela Ribeiro Fernandes,Centro,Residencial,2021-08-20
+HG-00150,Mateus Vieira Lima,Centro,Residencial,2024-08-03
+HG-00151,Igor Cardoso Santana,Leste,Residencial,2018-06-18
+HG-00152,Mercado Barbosa,Centro,Comercial,2025-06-12
+HG-00153,Vinícius Campos Oliveira,Norte,Residencial,2023-09-05
+HG-00154,Fernanda Correia Batista,Centro,Residencial,2013-12-13
+HG-00155,Marcelo Lopes Almeida,Oeste,Residencial,2014-03-30
+HG-00156,Luciana Campos Costa,Norte,Residencial,2010-01-30
+HG-00157,Ana Pereira Almeida,Centro,Residencial,2008-12-17
+HG-00158,Beatriz Costa Andrade,Leste,Residencial,2010-06-05
+HG-00159,Gabriel Batista Fernandes,Norte,Residencial,2018-02-27
+HG-00160,Vinícius Barbosa Martins,Centro,Residencial,2023-12-09
+HG-00161,Mariana Campos Carvalho,Norte,Residencial,2008-02-11
+HG-00162,Camila Gomes Barbosa,Norte,Residencial,2008-02-27
+HG-00163,Sílvia Oliveira Fernandes,Norte,Residencial,2026-06-30
+HG-00164,Daniela Gomes Barbosa,Norte,Residencial,2023-10-19
+HG-00165,Thiago Dias Rocha,Leste,Residencial,2011-11-20
+HG-00166,Vinícius Duarte Ferreira,Leste,Residencial,2010-11-21
+HG-00167,Escola Municipal Carvalho Ramos,Norte,Pública,2021-02-04
+HG-00168,Padaria Carvalho,Centro,Comercial,2015-01-16
+HG-00169,Rodrigo Melo Batista,Norte,Residencial,2019-03-06
+HG-00170,Tatiane Dias Melo,Norte,Residencial,2010-08-30
+HG-00171,Leonardo Duarte Oliveira,Oeste,Residencial,2019-08-05
+HG-00172,Farmácia Andrade,Leste,Comercial,2008-08-09
+HG-00173,Helena Costa Pereira,Oeste,Residencial,2023-04-24
+HG-00174,Padaria Nogueira,Norte,Comercial,2010-09-27
+HG-00175,Diego Santana Batista,Sul,Residencial,2011-12-29
+HG-00176,Isabela Nogueira Ribeiro,Centro,Residencial,2016-11-17
+HG-00177,Rafael Costa Carvalho,Norte,Residencial,2015-10-01
+HG-00178,Beatriz Santana Barbosa,Leste,Residencial,2025-02-01
+HG-00179,João Pereira Mendes,Leste,Residencial,2025-06-01
+HG-00180,Carlos Melo Barbosa,Norte,Residencial,2026-02-03
+HG-00181,Biblioteca Batista Ribeiro,Norte,Pública,2022-06-17
+HG-00182,Larissa Lopes Freitas,Sul,Residencial,2016-03-26
+HG-00183,Diego Ramos Andrade,Norte,Residencial,2009-09-16
+HG-00184,Igor Andrade Dias,Norte,Residencial,2011-07-21
+HG-00185,Luciana Correia Cardoso,Centro,Residencial,2019-06-11
+HG-00186,Biblioteca Machado Correia,Oeste,Pública,2009-06-23
+HG-00187,Farmácia Nogueira,Centro,Comercial,2023-09-28
+HG-00188,Hotel Oliveira,Norte,Comercial,2023-12-30
+HG-00189,Marcelo Martins Duarte,Sul,Residencial,2011-06-01
+HG-00190,Luciana Rocha Ribeiro,Sul,Residencial,2024-06-01
+HG-00191,Luciana Pereira Barbosa,Leste,Residencial,2016-10-10
+HG-00192,Beatriz Nogueira Mendes,Sul,Residencial,2018-03-03
+HG-00193,Natália Ramos Batista,Norte,Residencial,2019-05-31
+HG-00194,Thiago Duarte Oliveira,Leste,Residencial,2021-06-18
+HG-00195,Rafael Lima Machado,Sul,Residencial,2026-10-02
+HG-00196,Renata Gomes Costa,Sul,Residencial,2019-04-20
+HG-00197,Daniela Oliveira Moreira,Leste,Residencial,2019-10-02
+HG-00198,Helena Gomes Ribeiro,Sul,Residencial,2015-06-14
+HG-00199,Eduardo Vieira Cardoso,Sul,Residencial,2008-07-02
+HG-00200,Ana Costa Duarte,Leste,Residencial,2017-07-08
+HG-00201,Cerâmica Dias Ltda.,Norte,Industrial,2016-07-04
+HG-00202,Luciana Dias Lopes,Oeste,Residencial,2014-02-15
+HG-00203,João Oliveira Lopes,Sul,Residencial,2018-08-23
+HG-00204,Oficina Rocha,Centro,Comercial,2012-11-03
+HG-00205,Clínica Machado,Leste,Comercial,2011-11-12
+HG-00206,João Barbosa Ferreira,Oeste,Residencial,2025-12-26
+HG-00207,Helena Ramos Duarte,Leste,Residencial,2025-04-06
+HG-00208,Daniela Lopes Vieira,Leste,Residencial,2025-03-19
+HG-00209,Camila Dias Farias,Sul,Residencial,2015-03-16
+HG-00210,Diego Fernandes Teixeira,Sul,Residencial,2011-05-17
+HG-00211,Leonardo Barbosa Ribeiro,Norte,Residencial,2016-05-28
+HG-00212,Bruno Machado Ramos,Sul,Residencial,2025-02-05
+HG-00213,Papelaria Andrade,Leste,Comercial,2008-01-07
+HG-00214,Patrícia Gomes Campos,Oeste,Residencial,2008-08-26
+HG-00215,Vinícius Fernandes Santana,Centro,Residencial,2025-06-16
+HG-00216,Ana Ramos Campos,Leste,Residencial,2015-07-26
+HG-00217,Mariana Machado Lima,Norte,Residencial,2015-12-16
+HG-00218,Laticínios Moreira Ltda.,Sul,Industrial,2020-10-26
+HG-00219,Padaria Barbosa,Norte,Comercial,2026-05-27
+HG-00220,Restaurante Farias,Leste,Comercial,2025-12-10
+HG-00221,Renata Melo Carvalho,Sul,Residencial,2014-10-22
+HG-00222,Luciana Almeida Mendes,Sul,Residencial,2015-12-08
+HG-00223,Oficina Costa,Norte,Comercial,2019-09-06
+HG-00224,Padaria Ramos,Norte,Comercial,2016-04-29
+HG-00225,Renata Nogueira Andrade,Leste,Residencial,2022-06-21
+HG-00226,João Correia Martins,Leste,Residencial,2009-10-30
+HG-00227,Cerâmica Freitas Ltda.,Sul,Industrial,2012-05-12
+HG-00228,Ana Pereira Campos,Leste,Residencial,2009-07-07
+HG-00229,Clínica Freitas,Sul,Comercial,2013-02-08
+HG-00230,Patrícia Lopes Fernandes,Leste,Residencial,2024-05-11
+HG-00231,Sílvia Moreira Oliveira,Centro,Residencial,2014-04-07
+HG-00232,Carlos Pereira Machado,Norte,Residencial,2014-01-07
+HG-00233,Beatriz Costa Mendes,Oeste,Residencial,2023-03-06
+HG-00234,Paulo Campos Vieira,Leste,Residencial,2026-09-08
+HG-00235,Biblioteca Correia Vieira,Sul,Pública,2017-08-14
+HG-00236,Isabela Nogueira Machado,Leste,Residencial,2024-03-24
+HG-00237,Carlos Mendes Fernandes,Oeste,Residencial,2019-08-19
+HG-00238,Leonardo Vieira Rocha,Norte,Residencial,2012-06-25
+HG-00239,Sílvia Campos Cardoso,Norte,Residencial,2015-04-30
+HG-00240,Bruno Barbosa Melo,Leste,Residencial,2015-07-30
+HG-00241,Daniela Moreira Teixeira,Leste,Residencial,2020-12-01
+HG-00242,Fernanda Ferreira Fernandes,Centro,Residencial,2014-04-17
+HG-00243,João Correia Lopes,Sul,Residencial,2012-09-01
+HG-00244,Rafael Rocha Fernandes,Leste,Residencial,2014-11-18
+HG-00245,Centro Comunitário Fernandes Costa,Sul,Pública,2025-03-18
+HG-00246,Restaurante Vieira,Sul,Comercial,2025-12-20
+HG-00247,Luciana Barbosa Ramos,Sul,Residencial,2026-08-11
+HG-00248,Papelaria Martins,Centro,Comercial,2019-06-24
+HG-00249,Papelaria Ferreira,Centro,Comercial,2026-01-11
+HG-00250,Rafael Melo Oliveira,Centro,Residencial,2016-02-25
+HG-00251,Mariana Dias Andrade,Centro,Residencial,2009-10-02
+HG-00252,Papelaria Oliveira,Sul,Comercial,2024-09-30
+HG-00253,Thiago Batista Farias,Norte,Residencial,2025-05-19
+HG-00254,Beatriz Martins Ribeiro,Centro,Residencial,2022-02-19
+HG-00255,Bruno Batista Andrade,Centro,Residencial,2015-04-30
+HG-00256,Farmácia Mendes,Leste,Comercial,2026-07-09
+HG-00257,Têxtil Batista Ltda.,Leste,Industrial,2008-09-29
+HG-00258,Larissa Duarte Freitas,Oeste,Residencial,2015-08-21
+HG-00259,Farmácia Almeida,Sul,Comercial,2013-03-26
+HG-00260,Oficina Martins,Sul,Comercial,2015-11-06
+HG-00261,Isabela Melo Nogueira,Sul,Residencial,2025-01-03
+HG-00262,Isabela Ramos Cardoso,Leste,Residencial,2018-01-15
+HG-00263,Mateus Ramos Almeida,Norte,Residencial,2024-06-18
+HG-00264,Rafael Ferreira Teixeira,Norte,Residencial,2020-07-03
+HG-00265,Papelaria Farias,Norte,Comercial,2024-07-22
+HG-00266,Camila Andrade Almeida,Sul,Residencial,2026-06-30
+HG-00267,Helena Lopes Melo,Sul,Residencial,2026-06-10
+HG-00268,Eduardo Lopes Ferreira,Leste,Residencial,2017-02-02
+HG-00269,Natália Costa Duarte,Centro,Residencial,2016-11-18
+HG-00270,Unidade de Saúde Mendes Teixeira,Centro,Pública,2026-10-10
+HG-00271,Isabela Cardoso Moreira,Centro,Residencial,2018-01-08
+HG-00272,Daniela Carvalho Freitas,Norte,Residencial,2016-09-19
+HG-00273,Thiago Pereira Oliveira,Centro,Residencial,2021-05-03
+HG-00274,Rodrigo Gomes Vieira,Oeste,Residencial,2023-10-11
+HG-00275,Isabela Machado Costa,Centro,Residencial,2016-06-30
+HG-00276,Sílvia Ribeiro Gomes,Sul,Residencial,2015-05-21
+HG-00277,Biblioteca Vieira Teixeira,Sul,Pública,2022-12-19
+HG-00278,Isabela Ribeiro Oliveira,Sul,Residencial,2020-07-13
+HG-00279,Cerâmica Correia Ltda.,Centro,Industrial,2015-02-25
+HG-00280,Patrícia Martins Correia,Sul,Residencial,2019-04-21
+HG-00281,Leonardo Santana Machado,Norte,Residencial,2024-12-17
+HG-00282,Vanessa Cardoso Farias,Leste,Residencial,2024-04-12
+HG-00283,Biblioteca Ribeiro Melo,Norte,Pública,2017-04-25
+HG-00284,Padaria Batista,Sul,Comercial,2026-10-11
+HG-00285,Renata Santana Ferreira,Centro,Residencial,2021-09-13
+HG-00286,Isabela Oliveira Teixeira,Leste,Residencial,2025-09-12
+HG-00287,João Lopes Andrade,Sul,Residencial,2016-06-01
+HG-00288,Padaria Costa,Sul,Comercial,2025-07-03
+HG-00289,Helena Andrade Vieira,Centro,Residencial,2008-10-20
+HG-00290,Mariana Vieira Lima,Norte,Residencial,2020-10-06
+HG-00291,Larissa Teixeira Ribeiro,Sul,Residencial,2023-07-09
+HG-00292,Thiago Barbosa Machado,Centro,Residencial,2009-12-08
+HG-00293,Bruno Teixeira Mendes,Oeste,Residencial,2021-04-03
+HG-00294,Paulo Duarte Costa,Norte,Residencial,2026-04-13
+HG-00295,Hotel Andrade,Oeste,Comercial,2020-11-06
+HG-00296,Mateus Costa Lima,Centro,Residencial,2015-09-07
+HG-00297,Embalagens Lima Ltda.,Sul,Industrial,2008-12-24
+HG-00298,Daniela Machado Ferreira,Sul,Residencial,2020-03-18
+HG-00299,Vinícius Mendes Oliveira,Norte,Residencial,2008-05-10
+HG-00300,Larissa Correia Batista,Sul,Residencial,2018-02-05
+HG-00301,Bruno Barbosa Moreira,Centro,Residencial,2024-05-22
+HG-00302,Mariana Nogueira Rocha,Norte,Residencial,2009-08-27
+HG-00303,Fernanda Carvalho Barbosa,Leste,Residencial,2024-03-27
+HG-00304,Luciana Ribeiro Nogueira,Norte,Residencial,2026-01-29
+HG-00305,Vanessa Ribeiro Duarte,Sul,Residencial,2013-07-28
+HG-00306,Eduardo Campos Pereira,Centro,Residencial,2012-03-27
+HG-00307,Daniela Andrade Barbosa,Centro,Residencial,2009-02-13
+HG-00308,Eduardo Oliveira Ribeiro,Centro,Residencial,2020-08-29
+HG-00309,Fernanda Freitas Dias,Leste,Residencial,2025-08-16
+HG-00310,Patrícia Lima Ramos,Norte,Residencial,2017-07-17
+HG-00311,Daniela Costa Lima,Norte,Residencial,2024-02-10
+HG-00312,Centro Comunitário Oliveira Farias,Oeste,Pública,2019-05-14
+HG-00313,Thiago Gomes Costa,Norte,Residencial,2020-12-26
+HG-00314,Bruno Mendes Carvalho,Oeste,Residencial,2012-02-27
+HG-00315,Escola Municipal Martins Duarte,Oeste,Pública,2015-02-12
+HG-00316,Embalagens Teixeira Ltda.,Centro,Industrial,2025-08-25
+HG-00317,Mateus Pereira Correia,Sul,Residencial,2026-03-05
+HG-00318,Clínica Carvalho,Oeste,Comercial,2020-05-16
+HG-00319,Diego Lima Barbosa,Norte,Residencial,2017-06-29
+HG-00320,Mercado Correia,Leste,Comercial,2014-05-13
+HG-00321,Natália Lima Campos,Sul,Residencial,2008-08-25
+HG-00322,Juliana Freitas Martins,Centro,Residencial,2010-04-16
+HG-00323,Carlos Vieira Andrade,Leste,Residencial,2020-12-25
+HG-00324,Beatriz Barbosa Machado,Centro,Residencial,2008-07-06
+HG-00325,Bruno Freitas Mendes,Centro,Residencial,2025-08-03
+HG-00326,Bruno Dias Batista,Leste,Residencial,2011-06-22
+HG-00327,Bruno Fernandes Martins,Norte,Residencial,2010-11-05
+HG-00328,Beatriz Teixeira Santana,Sul,Residencial,2016-06-23
+HG-00329,Diego Batista Correia,Sul,Residencial,2013-01-21
+HG-00330,Otávio Almeida Correia,Norte,Residencial,2018-02-23
+HG-00331,Tatiane Teixeira Correia,Oeste,Residencial,2021-01-21
+HG-00332,Papelaria Machado,Leste,Comercial,2025-08-15
+HG-00333,Ana Fernandes Andrade,Oeste,Residencial,2026-01-13
+HG-00334,Natália Correia Ribeiro,Centro,Residencial,2016-10-23
+HG-00335,Igor Correia Ferreira,Leste,Residencial,2023-08-13
+HG-00336,Hotel Vieira,Sul,Comercial,2013-06-15
+HG-00337,Metalúrgica Correia Ltda.,Centro,Industrial,2015-04-05
+HG-00338,Restaurante Barbosa,Sul,Comercial,2014-02-15
+HG-00339,Sílvia Mendes Dias,Sul,Residencial,2012-05-23
+HG-00340,Têxtil Lopes Ltda.,Leste,Industrial,2015-08-16
+HG-00341,Bruno Lopes Campos,Sul,Residencial,2010-03-31
+HG-00342,Rodrigo Andrade Mendes,Centro,Residencial,2014-06-11
+HG-00343,Clínica Machado,Oeste,Comercial,2022-09-27
+HG-00344,João Costa Correia,Sul,Residencial,2022-07-07
+HG-00345,Paulo Ramos Santana,Oeste,Residencial,2017-02-23
+HG-00346,Camila Cardoso Rocha,Leste,Residencial,2021-06-18
+HG-00347,Rafael Moreira Fernandes,Norte,Residencial,2017-07-08
+HG-00348,Fernanda Ferreira Machado,Sul,Residencial,2025-04-07
+HG-00349,Bruno Lima Ramos,Centro,Residencial,2024-05-17
+HG-00350,Centro Comunitário Oliveira Campos,Leste,Pública,2009-09-19
+HG-00351,Mercado Lima,Leste,Comercial,2016-05-03
+HG-00352,Natália Duarte Costa,Leste,Residencial,2026-02-09
+HG-00353,Unidade de Saúde Fernandes Farias,Norte,Pública,2021-10-15
+HG-00354,Ana Campos Rocha,Centro,Residencial,2011-03-02
+HG-00355,Daniela Ramos Duarte,Norte,Residencial,2014-04-20
+HG-00356,Papelaria Ferreira,Norte,Comercial,2008-09-17
+HG-00357,Vinícius Lopes Melo,Norte,Residencial,2022-03-24
+HG-00358,Renata Oliveira Carvalho,Oeste,Residencial,2014-09-22
+HG-00359,Tatiane Melo Almeida,Norte,Residencial,2014-12-03
+HG-00360,Rafael Gomes Oliveira,Oeste,Residencial,2020-03-15
+HG-00361,Mercado Batista,Leste,Comercial,2015-11-22
+HG-00362,Gabriel Martins Moreira,Leste,Residencial,2020-05-09
+HG-00363,Rodrigo Costa Andrade,Norte,Residencial,2010-05-06
+HG-00364,Luciana Melo Dias,Sul,Residencial,2010-09-28
+HG-00365,Beatriz Dias Gomes,Norte,Residencial,2008-04-11
+HG-00366,Marcelo Melo Vieira,Norte,Residencial,2009-10-09
+HG-00367,Unidade de Saúde Oliveira Lopes,Norte,Pública,2014-03-19
+HG-00368,Mateus Carvalho Lopes,Sul,Residencial,2014-09-19
+HG-00369,Diego Farias Cardoso,Sul,Residencial,2014-02-20
+HG-00370,Marcelo Dias Almeida,Sul,Residencial,2026-02-10
+HG-00371,Escola Municipal Almeida Campos,Oeste,Pública,2015-08-12
+HG-00372,Vinícius Santana Lima,Norte,Residencial,2016-12-19
+HG-00373,Daniela Ramos Lima,Leste,Residencial,2021-02-06
+HG-00374,Bruno Andrade Freitas,Leste,Residencial,2021-02-20
+HG-00375,Otávio Barbosa Andrade,Leste,Residencial,2020-06-08
+HG-00376,Mercado Mendes,Leste,Comercial,2013-08-10
+HG-00377,Tatiane Fernandes Dias,Centro,Residencial,2021-10-11
+HG-00378,Tatiane Gomes Lopes,Norte,Residencial,2009-05-07
+HG-00379,Vinícius Correia Lima,Sul,Residencial,2024-12-08
+HG-00380,Larissa Santana Lopes,Centro,Residencial,2019-02-04
+HG-00381,Eduardo Freitas Lopes,Leste,Residencial,2009-11-11
+HG-00382,Leonardo Teixeira Duarte,Centro,Residencial,2022-05-05
+HG-00383,Bruno Ramos Teixeira,Norte,Residencial,2018-09-28
+HG-00384,Mateus Vieira Melo,Centro,Residencial,2021-09-18
+HG-00385,Vanessa Mendes Almeida,Leste,Residencial,2011-03-26
+HG-00386,Carlos Correia Ferreira,Centro,Residencial,2015-12-25
+HG-00387,Diego Lima Vieira,Norte,Residencial,2021-04-08
+HG-00388,João Moreira Almeida,Norte,Residencial,2008-06-02
+HG-00389,Restaurante Martins,Leste,Comercial,2024-02-17
+HG-00390,Helena Ferreira Cardoso,Leste,Residencial,2018-10-24
+HG-00391,Thiago Ribeiro Farias,Leste,Residencial,2023-08-03
+HG-00392,Rodrigo Lopes Lima,Oeste,Residencial,2021-09-10
+HG-00393,Daniela Vieira Batista,Norte,Residencial,2026-07-05
+HG-00394,Mateus Carvalho Mendes,Norte,Residencial,2020-01-05
+HG-00395,Helena Dias Farias,Sul,Residencial,2017-06-03
+HG-00396,Leonardo Almeida Melo,Norte,Residencial,2013-08-08
+HG-00397,Eduardo Farias Almeida,Leste,Residencial,2012-10-08
+HG-00398,Luciana Cardoso Machado,Norte,Residencial,2022-08-19
+HG-00399,Helena Dias Ferreira,Sul,Residencial,2026-05-03
+HG-00400,Igor Cardoso Farias,Centro,Residencial,2014-06-03
+HG-00401,João Batista Santana,Oeste,Residencial,2015-04-03
+HG-00402,Natália Barbosa Fernandes,Sul,Residencial,2014-02-05
+HG-00403,Otávio Barbosa Martins,Leste,Residencial,2013-04-22
+HG-00404,Diego Andrade Martins,Norte,Residencial,2026-06-04
+HG-00405,Metalúrgica Almeida Ltda.,Norte,Industrial,2009-02-05
+HG-00406,Thiago Ramos Cardoso,Centro,Residencial,2021-11-01
+HG-00407,Unidade de Saúde Oliveira Batista,Sul,Pública,2009-11-24
+HG-00408,Larissa Fernandes Moreira,Oeste,Residencial,2015-04-03
+HG-00409,Camila Correia Mendes,Norte,Residencial,2012-11-30
+HG-00410,Leonardo Campos Carvalho,Oeste,Residencial,2024-04-15
+HG-00411,Carlos Vieira Carvalho,Centro,Residencial,2012-12-13
+HG-00412,João Pereira Lima,Norte,Residencial,2026-03-05
+HG-00413,Ana Gomes Vieira,Centro,Residencial,2016-07-31
+HG-00414,João Almeida Carvalho,Norte,Residencial,2013-05-28
+HG-00415,Carlos Moreira Batista,Leste,Residencial,2016-08-10
+HG-00416,Rafael Gomes Fernandes,Centro,Residencial,2025-06-25
+HG-00417,Mercado Batista,Norte,Comercial,2019-03-05
+HG-00418,Papelaria Lima,Norte,Comercial,2015-10-22
+HG-00419,Biblioteca Teixeira Pereira,Oeste,Pública,2014-03-30
+HG-00420,Metalúrgica Lima Ltda.,Sul,Industrial,2023-01-22
+HG-00421,Patrícia Ramos Freitas,Norte,Residencial,2012-05-24
+HG-00422,Juliana Farias Machado,Sul,Residencial,2014-11-16
+HG-00423,Hotel Vieira,Centro,Comercial,2010-10-08
+HG-00424,Helena Ferreira Oliveira,Oeste,Residencial,2023-09-16
+HG-00425,Embalagens Oliveira Ltda.,Norte,Industrial,2015-10-31
+HG-00426,Papelaria Fernandes,Sul,Comercial,2008-10-22
+HG-00427,Diego Pereira Duarte,Centro,Residencial,2024-05-07
+HG-00428,Mariana Costa Vieira,Centro,Residencial,2008-10-08
+HG-00429,Otávio Costa Mendes,Leste,Residencial,2011-05-11
+HG-00430,Embalagens Lima Ltda.,Sul,Industrial,2022-12-03
+HG-00431,Igor Mendes Fernandes,Norte,Residencial,2020-06-24
+HG-00432,Paulo Martins Teixeira,Leste,Residencial,2015-06-16
+HG-00433,Ana Cardoso Campos,Centro,Residencial,2019-01-18
+HG-00434,Mariana Santana Costa,Oeste,Residencial,2021-04-26
+HG-00435,Otávio Nogueira Lima,Norte,Residencial,2025-02-06
+HG-00436,Têxtil Ferreira Ltda.,Centro,Industrial,2009-03-29
+HG-00437,Natália Freitas Duarte,Norte,Residencial,2015-03-16
+HG-00438,Luciana Costa Ribeiro,Centro,Residencial,2020-05-23
+HG-00439,Thiago Martins Farias,Sul,Residencial,2011-10-31
+HG-00440,Farmácia Almeida,Oeste,Comercial,2021-08-30
+HG-00441,Mariana Cardoso Melo,Norte,Residencial,2014-07-29
+HG-00442,Tatiane Almeida Fernandes,Leste,Residencial,2018-08-11
+HG-00443,Carlos Dias Santana,Leste,Residencial,2010-10-09
+HG-00444,Papelaria Machado,Norte,Comercial,2017-03-12
+HG-00445,Otávio Santana Dias,Sul,Residencial,2020-02-03
+HG-00446,Vanessa Almeida Freitas,Sul,Residencial,2020-06-07
+HG-00447,Isabela Nogueira Cardoso,Norte,Residencial,2009-06-14
+HG-00448,Juliana Dias Machado,Oeste,Residencial,2012-04-01
+HG-00449,Rafael Moreira Rocha,Sul,Residencial,2016-01-25
+HG-00450,Papelaria Teixeira,Oeste,Comercial,2012-08-14
+HG-00451,Mariana Lopes Ferreira,Sul,Residencial,2010-12-12
+HG-00452,Rodrigo Moreira Lopes,Sul,Residencial,2014-06-25
+HG-00453,João Freitas Rocha,Leste,Residencial,2011-02-16
+HG-00454,Vanessa Machado Batista,Norte,Residencial,2018-11-28
+HG-00455,Laticínios Campos Ltda.,Leste,Industrial,2009-09-02
+HG-00456,Natália Santana Ramos,Norte,Residencial,2014-10-21
+HG-00457,Renata Moreira Dias,Leste,Residencial,2026-01-21
+HG-00458,Rodrigo Batista Gomes,Leste,Residencial,2023-09-30
+HG-00459,Cerâmica Rocha Ltda.,Oeste,Industrial,2025-10-09
+HG-00460,Fernanda Martins Gomes,Sul,Residencial,2019-01-01
+HG-00461,Metalúrgica Batista Ltda.,Centro,Industrial,2023-10-10
+HG-00462,Thiago Moreira Campos,Sul,Residencial,2019-10-26
+HG-00463,Gabriel Freitas Dias,Norte,Residencial,2023-08-10
+HG-00464,Beatriz Freitas Moreira,Centro,Residencial,2019-04-15
+HG-00465,Otávio Fernandes Nogueira,Norte,Residencial,2023-12-05
+HG-00466,Farmácia Mendes,Leste,Comercial,2017-12-21
+HG-00467,Rafael Oliveira Mendes,Sul,Residencial,2011-11-07
+HG-00468,Tatiane Moreira Ribeiro,Leste,Residencial,2019-03-09
+HG-00469,Padaria Campos,Oeste,Comercial,2024-03-06
+HG-00470,Sílvia Melo Carvalho,Sul,Residencial,2023-08-20
+HG-00471,Mercado Mendes,Norte,Comercial,2018-10-04
+HG-00472,Daniela Cardoso Correia,Leste,Residencial,2012-08-03
+HG-00473,Diego Mendes Gomes,Sul,Residencial,2018-06-25
+HG-00474,Rafael Ramos Nogueira,Centro,Residencial,2017-08-19
+HG-00475,Marcelo Fernandes Gomes,Centro,Residencial,2023-05-11
+HG-00476,Isabela Duarte Barbosa,Norte,Residencial,2025-06-05
+HG-00477,Beatriz Rocha Machado,Sul,Residencial,2026-05-08
+HG-00478,Unidade de Saúde Farias Costa,Leste,Pública,2012-09-10
+HG-00479,Rafael Dias Campos,Sul,Residencial,2014-04-30
+HG-00480,Papelaria Moreira,Sul,Comercial,2019-02-25
+HG-00481,Sílvia Oliveira Teixeira,Sul,Residencial,2013-08-22
+HG-00482,Isabela Barbosa Batista,Centro,Residencial,2026-09-29
+HG-00483,Eduardo Nogueira Ramos,Centro,Residencial,2008-08-08
+HG-00484,Igor Melo Rocha,Centro,Residencial,2012-07-20
+HG-00485,Leonardo Pereira Santana,Norte,Residencial,2020-06-02
+HG-00486,Bruno Farias Costa,Leste,Residencial,2017-11-24
+HG-00487,Vanessa Almeida Ferreira,Norte,Residencial,2017-09-23
+HG-00488,Laticínios Gomes Ltda.,Centro,Industrial,2026-04-14
+HG-00489,Fernanda Barbosa Farias,Centro,Residencial,2012-05-17
+HG-00490,Camila Cardoso Vieira,Sul,Residencial,2019-04-03
+HG-00491,Ana Costa Andrade,Sul,Residencial,2008-12-08
+HG-00492,Padaria Ribeiro,Leste,Comercial,2019-07-09
+HG-00493,Eduardo Machado Costa,Centro,Residencial,2013-05-05
+HG-00494,Mercado Melo,Sul,Comercial,2020-03-12
+HG-00495,Juliana Batista Teixeira,Norte,Residencial,2010-02-15
+HG-00496,Patrícia Ramos Santana,Sul,Residencial,2019-02-19
+HG-00497,Daniela Lopes Campos,Centro,Residencial,2013-02-19
+HG-00498,Patrícia Carvalho Correia,Centro,Residencial,2026-03-22
+HG-00499,Natália Lima Ramos,Centro,Residencial,2021-07-28
+HG-00500,Hotel Costa,Centro,Comercial,2020-06-24
+HG-00501,Rafael Dias Batista,Norte,Residencial,2015-07-28
+HG-00502,Mercado Santana,Sul,Comercial,2017-12-13
+HG-00503,Sílvia Oliveira Almeida,Centro,Residencial,2009-12-31
+HG-00504,João Barbosa Ferreira,Norte,Residencial,2025-03-22
+HG-00505,Thiago Teixeira Barbosa,Centro,Residencial,2020-02-14
+HG-00506,Beatriz Melo Vieira,Norte,Residencial,2022-07-30
+HG-00507,Vinícius Farias Freitas,Sul,Residencial,2014-06-22
+HG-00508,Rafael Andrade Campos,Leste,Residencial,2023-08-04
+HG-00509,Camila Teixeira Andrade,Centro,Residencial,2017-09-08
+HG-00510,Gabriel Andrade Nogueira,Oeste,Residencial,2023-10-09
+HG-00511,Mercado Ferreira,Sul,Comercial,2008-10-14
+HG-00512,Beatriz Gomes Farias,Centro,Residencial,2017-09-06
+HG-00513,Igor Lima Santana,Centro,Residencial,2021-06-19
+HG-00514,Beatriz Andrade Oliveira,Centro,Residencial,2020-11-22
+HG-00515,Escola Municipal Costa Melo,Oeste,Pública,2013-08-27
+HG-00516,Gabriel Freitas Machado,Centro,Residencial,2016-07-27
+HG-00517,Bruno Ferreira Mendes,Centro,Residencial,2023-01-05
+HG-00518,Embalagens Carvalho Ltda.,Leste,Industrial,2010-08-08
+HG-00519,Bruno Nogueira Ramos,Sul,Residencial,2018-06-20
+HG-00520,Gabriel Lima Barbosa,Leste,Residencial,2015-05-28
+HG-00521,Otávio Correia Martins,Centro,Residencial,2012-10-30
+HG-00522,Isabela Fernandes Andrade,Norte,Residencial,2024-03-05
+HG-00523,Tatiane Rocha Nogueira,Leste,Residencial,2010-07-04
+HG-00524,Gabriel Ferreira Moreira,Centro,Residencial,2017-10-14
+HG-00525,Mariana Oliveira Lima,Centro,Residencial,2022-05-28
+HG-00526,Mateus Pereira Campos,Sul,Residencial,2020-04-09
+HG-00527,Thiago Costa Lopes,Norte,Residencial,2008-12-11
+HG-00528,Restaurante Correia,Sul,Comercial,2022-08-03
+HG-00529,Rodrigo Costa Gomes,Sul,Residencial,2018-03-16
+HG-00530,João Cardoso Mendes,Sul,Residencial,2014-05-06
+HG-00531,Vanessa Martins Melo,Sul,Residencial,2025-04-10
+HG-00532,Diego Santana Duarte,Norte,Residencial,2009-01-04
+HG-00533,Sílvia Ramos Carvalho,Leste,Residencial,2026-09-11
+HG-00534,Hotel Nogueira,Norte,Comercial,2022-07-07
+HG-00535,Carlos Farias Moreira,Oeste,Residencial,2009-12-24
+HG-00536,Escola Municipal Mendes Gomes,Leste,Pública,2015-08-10
+HG-00537,Padaria Duarte,Norte,Comercial,2026-06-02
+HG-00538,Juliana Lopes Ribeiro,Sul,Residencial,2020-07-21
+HG-00539,Camila Oliveira Martins,Sul,Residencial,2019-06-01
+HG-00540,Gabriel Costa Nogueira,Norte,Residencial,2010-06-19
+HG-00541,Otávio Vieira Mendes,Norte,Residencial,2021-03-04
+HG-00542,Mercado Ribeiro,Leste,Comercial,2010-07-14
+HG-00543,Escola Municipal Ribeiro Correia,Norte,Pública,2017-03-22
+HG-00544,Isabela Lopes Correia,Sul,Residencial,2014-07-12
+HG-00545,Carlos Batista Cardoso,Sul,Residencial,2026-02-08
+HG-00546,Papelaria Nogueira,Sul,Comercial,2022-09-10
+HG-00547,Têxtil Lopes Ltda.,Oeste,Industrial,2025-05-01
+HG-00548,Otávio Ferreira Gomes,Sul,Residencial,2010-08-20
+HG-00549,Mateus Barbosa Moreira,Norte,Residencial,2024-08-18
+HG-00550,Otávio Ferreira Costa,Centro,Residencial,2013-10-22
+HG-00551,Otávio Cardoso Andrade,Sul,Residencial,2026-02-23
+HG-00552,Têxtil Lima Ltda.,Sul,Industrial,2025-12-30
+HG-00553,Padaria Barbosa,Sul,Comercial,2010-11-19
+HG-00554,Otávio Oliveira Almeida,Norte,Residencial,2026-01-13
+HG-00555,Mariana Teixeira Correia,Sul,Residencial,2026-04-02
+HG-00556,João Santana Lima,Centro,Residencial,2019-07-11
+HG-00557,Mateus Dias Vieira,Norte,Residencial,2010-05-11
+HG-00558,Otávio Rocha Andrade,Centro,Residencial,2016-01-17
+HG-00559,Luciana Almeida Ferreira,Sul,Residencial,2016-05-16
+HG-00560,Padaria Correia,Norte,Comercial,2017-11-24
+HG-00561,Mariana Carvalho Ferreira,Sul,Residencial,2015-08-16
+HG-00562,Eduardo Andrade Pereira,Leste,Residencial,2010-03-01
+HG-00563,Camila Rocha Andrade,Sul,Residencial,2015-09-25
+HG-00564,Paulo Melo Batista,Leste,Residencial,2010-02-03
+HG-00565,Gabriel Vieira Costa,Sul,Residencial,2026-09-26
+HG-00566,João Campos Gomes,Sul,Residencial,2024-12-15
+HG-00567,Patrícia Fernandes Oliveira,Sul,Residencial,2026-01-19
+HG-00568,Isabela Almeida Oliveira,Oeste,Residencial,2026-06-05
+HG-00569,Igor Correia Rocha,Centro,Residencial,2020-06-11
+HG-00570,Renata Nogueira Moreira,Sul,Residencial,2020-01-27
+HG-00571,Larissa Martins Almeida,Centro,Residencial,2016-02-08
+HG-00572,João Oliveira Nogueira,Oeste,Residencial,2009-02-18
+HG-00573,Ana Rocha Campos,Leste,Residencial,2026-08-10
+HG-00574,Laticínios Lima Ltda.,Leste,Industrial,2021-02-24
+HG-00575,Isabela Batista Lopes,Sul,Residencial,2023-10-27
+HG-00576,Thiago Gomes Martins,Leste,Residencial,2016-12-21
+HG-00577,Camila Vieira Lopes,Centro,Residencial,2024-03-24
+HG-00578,Rodrigo Gomes Lopes,Norte,Residencial,2019-08-26
+HG-00579,Padaria Vieira,Sul,Comercial,2022-06-01
+HG-00580,Patrícia Dias Cardoso,Norte,Residencial,2019-03-08
+HG-00581,Eduardo Ramos Nogueira,Centro,Residencial,2008-10-08
+HG-00582,Embalagens Mendes Ltda.,Norte,Industrial,2009-06-24
+HG-00583,Helena Machado Andrade,Norte,Residencial,2025-06-05
+HG-00584,Gabriel Gomes Machado,Leste,Residencial,2012-12-11
+HG-00585,Igor Cardoso Andrade,Leste,Residencial,2026-03-08
+HG-00586,Vinícius Melo Farias,Leste,Residencial,2017-12-16
+HG-00587,Metalúrgica Cardoso Ltda.,Leste,Industrial,2025-04-03
+HG-00588,Juliana Andrade Cardoso,Sul,Residencial,2013-03-14
+HG-00589,João Batista Cardoso,Oeste,Residencial,2021-09-12
+HG-00590,João Teixeira Santana,Sul,Residencial,2018-08-01
+HG-00591,Tatiane Santana Ramos,Leste,Residencial,2015-03-15
+HG-00592,Mateus Costa Oliveira,Norte,Residencial,2019-09-03
+HG-00593,Isabela Melo Martins,Centro,Residencial,2014-02-27
+HG-00594,Eduardo Moreira Costa,Leste,Residencial,2019-06-27
+HG-00595,Clínica Fernandes,Norte,Comercial,2022-05-12
+HG-00596,Fernanda Freitas Duarte,Centro,Residencial,2019-02-28
+HG-00597,Rodrigo Santana Fernandes,Leste,Residencial,2011-07-10
+HG-00598,João Carvalho Rocha,Sul,Residencial,2008-12-22
+HG-00599,Padaria Batista,Centro,Comercial,2008-11-17
+HG-00600,Centro Comunitário Carvalho Andrade,Sul,Pública,2016-02-14
+HG-00601,Luciana Nogueira Rocha,Norte,Residencial,2014-12-12
+HG-00602,Biblioteca Batista Teixeira,Norte,Pública,2008-10-28
+HG-00603,Tatiane Pereira Lopes,Oeste,Residencial,2019-09-26
+HG-00604,Farmácia Gomes,Leste,Comercial,2012-07-02
+HG-00605,Eduardo Dias Ribeiro,Leste,Residencial,2011-04-15
+HG-00606,Beatriz Andrade Santana,Oeste,Residencial,2011-01-24
+HG-00607,Rodrigo Ramos Freitas,Sul,Residencial,2026-05-06
+HG-00608,Renata Melo Fernandes,Oeste,Residencial,2018-06-28
+HG-00609,Thiago Lima Melo,Leste,Residencial,2026-02-10
+HG-00610,Metalúrgica Correia Ltda.,Norte,Industrial,2013-01-12
+HG-00611,Luciana Cardoso Batista,Sul,Residencial,2008-06-08
+HG-00612,Diego Moreira Lopes,Norte,Residencial,2014-08-01
+HG-00613,Rafael Machado Correia,Centro,Residencial,2022-02-13
+HG-00614,Mateus Campos Farias,Centro,Residencial,2011-07-16
+HG-00615,Daniela Gomes Nogueira,Centro,Residencial,2021-04-27
+HG-00616,Biblioteca Freitas Fernandes,Norte,Pública,2013-03-18
+HG-00617,Marcelo Rocha Ribeiro,Leste,Residencial,2012-08-13
+HG-00618,Leonardo Campos Mendes,Sul,Residencial,2016-10-27
+HG-00619,Mariana Nogueira Campos,Norte,Residencial,2023-10-04
+HG-00620,Clínica Barbosa,Sul,Comercial,2013-02-01
+HG-00621,Hotel Lopes,Leste,Comercial,2014-07-05
+HG-00622,Padaria Correia,Leste,Comercial,2025-05-27
+HG-00623,Fernanda Vieira Batista,Oeste,Residencial,2011-10-15
+HG-00624,Patrícia Rocha Martins,Sul,Residencial,2026-06-29
+HG-00625,Otávio Ramos Lopes,Norte,Residencial,2015-09-02
+HG-00626,Helena Mendes Martins,Norte,Residencial,2017-06-24
+HG-00627,Biblioteca Fernandes Dias,Sul,Pública,2012-02-07
+HG-00628,Marcelo Duarte Andrade,Norte,Residencial,2020-03-17
+HG-00629,Gabriel Machado Correia,Norte,Residencial,2018-01-29
+HG-00630,Thiago Melo Rocha,Centro,Residencial,2016-11-12
+HG-00631,Juliana Oliveira Ferreira,Norte,Residencial,2019-03-04
+HG-00632,Daniela Santana Batista,Norte,Residencial,2020-12-26
+HG-00633,Leonardo Andrade Vieira,Sul,Residencial,2022-11-11
+HG-00634,Carlos Pereira Moreira,Oeste,Residencial,2026-07-03
+HG-00635,Diego Farias Oliveira,Norte,Residencial,2019-02-25
+HG-00636,Juliana Ramos Costa,Sul,Residencial,2026-01-13
+HG-00637,Metalúrgica Ribeiro Ltda.,Sul,Industrial,2026-09-02
+HG-00638,Diego Costa Lima,Sul,Residencial,2018-03-29
+HG-00639,Carlos Farias Freitas,Centro,Residencial,2013-12-31
+HG-00640,Otávio Dias Melo,Centro,Residencial,2026-02-10
+HG-00641,Padaria Barbosa,Norte,Comercial,2016-03-20
+HG-00642,Larissa Lima Moreira,Centro,Residencial,2021-05-13
+HG-00643,Paulo Rocha Duarte,Sul,Residencial,2024-06-21
+HG-00644,Luciana Batista Pereira,Oeste,Residencial,2012-12-06
+HG-00645,Camila Lopes Almeida,Sul,Residencial,2025-07-14
+HG-00646,Vanessa Correia Almeida,Leste,Residencial,2010-11-15
+HG-00647,Natália Almeida Nogueira,Sul,Residencial,2009-03-02
+HG-00648,Carlos Freitas Ferreira,Norte,Residencial,2020-02-11
+HG-00649,Gabriel Campos Fernandes,Leste,Residencial,2012-07-27
+HG-00650,Eduardo Cardoso Vieira,Norte,Residencial,2022-04-05
+HG-00651,Renata Farias Santana,Norte,Residencial,2026-08-29
+HG-00652,Thiago Nogueira Freitas,Norte,Residencial,2019-09-14
+HG-00653,Juliana Duarte Cardoso,Norte,Residencial,2026-09-22
+HG-00654,Clínica Batista,Centro,Comercial,2026-07-18
+HG-00655,Rodrigo Dias Farias,Leste,Residencial,2011-03-02
+HG-00656,João Mendes Cardoso,Centro,Residencial,2012-04-27
+HG-00657,Otávio Freitas Correia,Centro,Residencial,2009-05-02
+HG-00658,Tatiane Fernandes Ferreira,Sul,Residencial,2008-07-03
+HG-00659,Rodrigo Mendes Pereira,Centro,Residencial,2024-06-17
+HG-00660,Mercado Andrade,Leste,Comercial,2019-06-22
+HG-00661,Diego Cardoso Nogueira,Sul,Residencial,2018-09-16
+HG-00662,Daniela Machado Barbosa,Oeste,Residencial,2018-04-25
+HG-00663,Padaria Rocha,Norte,Comercial,2013-12-09
+HG-00664,Leonardo Moreira Campos,Sul,Residencial,2025-12-17
+HG-00665,Vinícius Nogueira Melo,Sul,Residencial,2022-07-01
+HG-00666,Mateus Santana Gomes,Sul,Residencial,2018-11-09
+HG-00667,Daniela Melo Carvalho,Norte,Residencial,2011-08-10
+HG-00668,Fernanda Lima Ramos,Sul,Residencial,2013-05-26
+HG-00669,Daniela Moreira Duarte,Norte,Residencial,2016-12-24
+HG-00670,Clínica Nogueira,Sul,Comercial,2008-04-10
+HG-00671,Vanessa Lima Ribeiro,Oeste,Residencial,2012-08-16
+HG-00672,Mariana Barbosa Moreira,Norte,Residencial,2017-01-01
+HG-00673,Sílvia Duarte Ramos,Leste,Residencial,2023-03-12
+HG-00674,Eduardo Dias Campos,Leste,Residencial,2017-05-18
+HG-00675,Carlos Andrade Vieira,Sul,Residencial,2017-10-21
+HG-00676,Luciana Batista Freitas,Leste,Residencial,2023-02-06
+HG-00677,Carlos Machado Duarte,Sul,Residencial,2010-10-31
+HG-00678,Isabela Teixeira Duarte,Norte,Residencial,2023-03-08
+HG-00679,Gabriel Ramos Duarte,Sul,Residencial,2019-10-18
+HG-00680,Diego Pereira Rocha,Sul,Residencial,2012-10-25
+HG-00681,Eduardo Ramos Carvalho,Norte,Residencial,2017-04-15
+HG-00682,Biblioteca Ferreira Cardoso,Oeste,Pública,2013-12-28
+HG-00683,Diego Mendes Carvalho,Norte,Residencial,2026-03-02
+HG-00684,Natália Pereira Batista,Centro,Residencial,2024-05-27
+HG-00685,Larissa Farias Rocha,Centro,Residencial,2009-11-14
+HG-00686,Marcelo Campos Costa,Oeste,Residencial,2026-05-31
+HG-00687,Mariana Carvalho Freitas,Oeste,Residencial,2022-04-09
+HG-00688,Igor Gomes Cardoso,Leste,Residencial,2022-04-24
+HG-00689,Centro Comunitário Oliveira Martins,Sul,Pública,2025-01-02
+HG-00690,Hotel Costa,Leste,Comercial,2020-08-11
+HG-00691,Clínica Correia,Norte,Comercial,2019-12-24
+HG-00692,Juliana Pereira Campos,Leste,Residencial,2017-06-26
+HG-00693,Eduardo Barbosa Moreira,Oeste,Residencial,2014-08-06
+HG-00694,Rodrigo Fernandes Batista,Centro,Residencial,2009-07-06
+HG-00695,Vanessa Cardoso Melo,Centro,Residencial,2011-07-20
+HG-00696,Gabriel Martins Duarte,Leste,Residencial,2025-07-20
+HG-00697,Fernanda Vieira Gomes,Sul,Residencial,2012-11-16
+HG-00698,Igor Ramos Cardoso,Sul,Residencial,2013-06-29
+HG-00699,Otávio Machado Nogueira,Norte,Residencial,2015-03-17
+HG-00700,Paulo Dias Almeida,Norte,Residencial,2022-03-29
+HG-00701,Natália Ribeiro Cardoso,Norte,Residencial,2011-09-02
+HG-00702,Thiago Moreira Correia,Oeste,Residencial,2017-07-28
+HG-00703,Leonardo Ramos Martins,Centro,Residencial,2019-12-22
+HG-00704,Otávio Batista Farias,Leste,Residencial,2026-04-16
+HG-00705,Helena Batista Freitas,Norte,Residencial,2019-12-31
+HG-00706,Rodrigo Moreira Rocha,Leste,Residencial,2016-06-29
+HG-00707,Renata Batista Vieira,Leste,Residencial,2020-02-10
+HG-00708,Marcelo Lima Melo,Norte,Residencial,2016-09-30
+HG-00709,Igor Rocha Vieira,Norte,Residencial,2025-09-14
+HG-00710,Marcelo Gomes Carvalho,Norte,Residencial,2016-03-16
+HG-00711,Rodrigo Carvalho Martins,Sul,Residencial,2010-05-27
+HG-00712,Gabriel Nogueira Oliveira,Centro,Residencial,2013-04-15
+HG-00713,Renata Oliveira Farias,Sul,Residencial,2009-06-11
+HG-00714,Clínica Cardoso,Oeste,Comercial,2017-04-06
+HG-00715,Mariana Cardoso Dias,Leste,Residencial,2018-02-23
+HG-00716,Restaurante Nogueira,Sul,Comercial,2016-02-19
+HG-00717,Larissa Machado Freitas,Sul,Residencial,2020-01-22
+HG-00718,Renata Costa Pereira,Oeste,Residencial,2020-05-27
+HG-00719,Rafael Duarte Cardoso,Norte,Residencial,2022-08-24
+HG-00720,Restaurante Moreira,Norte,Comercial,2010-01-18
+HG-00721,Farmácia Oliveira,Leste,Comercial,2026-08-27
+HG-00722,Thiago Ferreira Nogueira,Norte,Residencial,2026-01-17
+HG-00723,Ana Santana Farias,Norte,Residencial,2010-03-25
+HG-00724,Bruno Lima Barbosa,Leste,Residencial,2017-07-19
+HG-00725,Embalagens Duarte Ltda.,Oeste,Industrial,2010-06-06
+HG-00726,Unidade de Saúde Pereira Machado,Oeste,Pública,2010-12-09
+HG-00727,Laticínios Machado Ltda.,Oeste,Industrial,2016-08-16
+HG-00728,Cerâmica Martins Ltda.,Norte,Industrial,2018-01-27
+HG-00729,Carlos Lima Melo,Norte,Residencial,2016-10-11
+HG-00730,Natália Machado Batista,Leste,Residencial,2015-08-24
+HG-00731,Sílvia Nogueira Teixeira,Sul,Residencial,2009-06-08
+HG-00732,Leonardo Melo Duarte,Oeste,Residencial,2010-01-08
+HG-00733,Rodrigo Santana Gomes,Sul,Residencial,2023-07-12
+HG-00734,Thiago Almeida Moreira,Leste,Residencial,2021-01-31
+HG-00735,Helena Lopes Teixeira,Norte,Residencial,2018-08-21
+HG-00736,Biblioteca Lima Lopes,Norte,Pública,2022-09-13
+HG-00737,Larissa Lima Ribeiro,Leste,Residencial,2015-08-26
+HG-00738,Mariana Gomes Farias,Sul,Residencial,2022-05-03
+HG-00739,Ana Rocha Farias,Oeste,Residencial,2018-10-02
+HG-00740,Vanessa Melo Santana,Leste,Residencial,2012-04-24
+HG-00741,Marcelo Almeida Farias,Leste,Residencial,2026-04-15
+HG-00742,Marcelo Ferreira Oliveira,Norte,Residencial,2016-05-13
+HG-00743,Rafael Dias Fernandes,Norte,Residencial,2018-01-25
+HG-00744,Patrícia Freitas Santana,Norte,Residencial,2022-05-03
+HG-00745,Thiago Ferreira Duarte,Oeste,Residencial,2026-06-23
+HG-00746,Larissa Freitas Barbosa,Sul,Residencial,2018-06-03
+HG-00747,Papelaria Ferreira,Oeste,Comercial,2008-12-07
+HG-00748,Bruno Melo Moreira,Centro,Residencial,2020-11-23
+HG-00749,Renata Dias Ribeiro,Leste,Residencial,2026-10-04
+HG-00750,Larissa Rocha Almeida,Norte,Residencial,2013-12-13
+HG-00751,Marcelo Carvalho Martins,Norte,Residencial,2022-11-06
+HG-00752,Marcelo Fernandes Andrade,Centro,Residencial,2025-12-18
+HG-00753,Daniela Ramos Lima,Leste,Residencial,2014-05-24
+HG-00754,João Rocha Melo,Leste,Residencial,2010-07-27
+HG-00755,Marcelo Ferreira Correia,Sul,Residencial,2023-12-28
+HG-00756,Igor Moreira Rocha,Sul,Residencial,2015-12-07
+HG-00757,Bruno Santana Ramos,Norte,Residencial,2024-03-09
+HG-00758,Igor Fernandes Nogueira,Leste,Residencial,2023-05-17
+HG-00759,Hotel Dias,Sul,Comercial,2013-05-21
+HG-00760,Rafael Andrade Farias,Sul,Residencial,2016-07-15
+HG-00761,Unidade de Saúde Ramos Almeida,Norte,Pública,2023-08-26
+HG-00762,Rodrigo Lopes Batista,Sul,Residencial,2022-07-06
+HG-00763,Helena Martins Santana,Norte,Residencial,2017-10-04
+HG-00764,Larissa Almeida Rocha,Sul,Residencial,2010-01-22
+HG-00765,Camila Farias Santana,Oeste,Residencial,2018-03-12
+HG-00766,Marcelo Machado Vieira,Leste,Residencial,2015-12-13
+HG-00767,Padaria Pereira,Leste,Comercial,2014-05-31
+HG-00768,Clínica Oliveira,Centro,Comercial,2011-01-31
+HG-00769,Paulo Campos Carvalho,Sul,Residencial,2024-04-10
+HG-00770,Helena Farias Duarte,Norte,Residencial,2010-05-04
+HG-00771,Mateus Nogueira Martins,Sul,Residencial,2021-02-24
+HG-00772,Clínica Costa,Sul,Comercial,2026-05-06
+HG-00773,Luciana Cardoso Andrade,Leste,Residencial,2021-07-03
+HG-00774,Rafael Machado Gomes,Sul,Residencial,2023-01-31
+HG-00775,Gabriel Rocha Cardoso,Oeste,Residencial,2009-06-03
+HG-00776,Bruno Teixeira Melo,Leste,Residencial,2012-06-11
+HG-00777,Oficina Pereira,Centro,Comercial,2014-05-13
+HG-00778,Thiago Carvalho Andrade,Centro,Residencial,2018-08-30
+HG-00779,Patrícia Pereira Andrade,Oeste,Residencial,2023-03-11
+HG-00780,Gabriel Duarte Almeida,Norte,Residencial,2012-03-01
+HG-00781,Vinícius Oliveira Vieira,Norte,Residencial,2022-02-08
+HG-00782,Hotel Vieira,Norte,Comercial,2026-09-07
+HG-00783,Rafael Ramos Lima,Norte,Residencial,2015-02-14
+HG-00784,Isabela Almeida Ferreira,Leste,Residencial,2025-06-12
+HG-00785,Helena Vieira Barbosa,Leste,Residencial,2025-06-12
+HG-00786,Thiago Barbosa Fernandes,Norte,Residencial,2009-01-12
+HG-00787,Clínica Correia,Oeste,Comercial,2012-11-24
+HG-00788,Clínica Correia,Centro,Comercial,2010-03-18
+HG-00789,Clínica Cardoso,Centro,Comercial,2021-11-02
+HG-00790,Metalúrgica Martins Ltda.,Oeste,Industrial,2019-03-15
+HG-00791,Juliana Oliveira Gomes,Oeste,Residencial,2016-04-24
+HG-00792,Paulo Pereira Andrade,Norte,Residencial,2009-07-19
+HG-00793,Camila Freitas Vieira,Sul,Residencial,2018-07-29
+HG-00794,Vanessa Almeida Farias,Leste,Residencial,2010-03-20
+HG-00795,Vinícius Almeida Ferreira,Centro,Residencial,2015-07-07
+HG-00796,Daniela Almeida Campos,Leste,Residencial,2018-04-22
+HG-00797,Natália Fernandes Mendes,Oeste,Residencial,2021-03-30
+HG-00798,Marcelo Machado Ribeiro,Norte,Residencial,2014-10-07
+HG-00799,Restaurante Ferreira,Leste,Comercial,2013-06-10
+HG-00800,Carlos Lopes Machado,Oeste,Residencial,2015-06-20
+HG-00801,Tatiane Dias Oliveira,Norte,Residencial,2011-05-10
+HG-00802,Otávio Santana Lopes,Oeste,Residencial,2026-08-27
+HG-00803,Helena Oliveira Carvalho,Centro,Residencial,2025-07-09
+HG-00804,Rafael Moreira Ferreira,Centro,Residencial,2015-01-05
+HG-00805,Thiago Carvalho Machado,Centro,Residencial,2022-11-23
+HG-00806,Mateus Teixeira Nogueira,Centro,Residencial,2023-12-10
+HG-00807,Larissa Campos Santana,Norte,Residencial,2009-12-02
+HG-00808,Restaurante Mendes,Leste,Comercial,2019-04-02
+HG-00809,Centro Comunitário Martins Barbosa,Leste,Pública,2018-03-16
+HG-00810,Renata Moreira Machado,Leste,Residencial,2016-04-09
+HG-00811,Natália Costa Rocha,Sul,Residencial,2014-02-01
+HG-00812,Diego Oliveira Correia,Centro,Residencial,2012-04-02
+HG-00813,Helena Dias Ribeiro,Norte,Residencial,2012-08-14
+HG-00814,Thiago Almeida Teixeira,Centro,Residencial,2024-10-24
+HG-00815,Padaria Mendes,Sul,Comercial,2025-03-21
+HG-00816,Mateus Mendes Almeida,Oeste,Residencial,2014-09-15
+HG-00817,Marcelo Farias Oliveira,Norte,Residencial,2013-05-02
+HG-00818,Diego Nogueira Cardoso,Norte,Residencial,2021-04-07
+HG-00819,Vanessa Correia Gomes,Sul,Residencial,2010-11-10
+HG-00820,Biblioteca Pereira Ramos,Oeste,Pública,2015-03-16
+HG-00821,Carlos Ferreira Campos,Sul,Residencial,2014-01-03
+HG-00822,Isabela Santana Moreira,Norte,Residencial,2018-08-16
+HG-00823,Otávio Almeida Dias,Leste,Residencial,2014-10-03
+HG-00824,Gabriel Ferreira Lima,Centro,Residencial,2017-12-24
+HG-00825,Patrícia Correia Ramos,Norte,Residencial,2026-08-04
+HG-00826,Sílvia Costa Teixeira,Sul,Residencial,2025-09-26
+HG-00827,Luciana Pereira Lima,Norte,Residencial,2020-10-05
+HG-00828,Vinícius Cardoso Correia,Oeste,Residencial,2018-10-30
+HG-00829,Patrícia Lopes Batista,Oeste,Residencial,2016-07-06
+HG-00830,Leonardo Nogueira Cardoso,Leste,Residencial,2024-12-26
+HG-00831,Embalagens Pereira Ltda.,Norte,Industrial,2015-02-26
+HG-00832,Bruno Teixeira Ramos,Sul,Residencial,2017-12-25
+HG-00833,Clínica Dias,Leste,Comercial,2017-03-22
+HG-00834,Hotel Teixeira,Centro,Comercial,2011-03-22
+HG-00835,Igor Pereira Santana,Leste,Residencial,2019-11-07
+HG-00836,Gabriel Ramos Nogueira,Sul,Residencial,2017-02-18
+HG-00837,Juliana Lopes Freitas,Norte,Residencial,2014-05-24
+HG-00838,Beatriz Duarte Ribeiro,Norte,Residencial,2010-02-18
+HG-00839,Hotel Cardoso,Norte,Comercial,2026-01-04
+HG-00840,Gabriel Oliveira Pereira,Leste,Residencial,2014-02-07
+HG-00841,Larissa Batista Teixeira,Oeste,Residencial,2016-10-16
+HG-00842,Cerâmica Lima Ltda.,Sul,Industrial,2026-08-14
+HG-00843,Daniela Oliveira Barbosa,Oeste,Residencial,2011-11-08
+HG-00844,Hotel Freitas,Leste,Comercial,2023-01-06
+HG-00845,Marcelo Nogueira Ribeiro,Norte,Residencial,2026-03-28
+HG-00846,Igor Batista Machado,Norte,Residencial,2014-06-20
+HG-00847,Rodrigo Farias Fernandes,Sul,Residencial,2023-05-28
+HG-00848,Daniela Melo Oliveira,Leste,Residencial,2009-03-19
+HG-00849,Rafael Ribeiro Ramos,Sul,Residencial,2013-06-10
+HG-00850,Larissa Ferreira Dias,Centro,Residencial,2014-02-26
+HG-00851,Otávio Correia Dias,Oeste,Residencial,2020-05-05
+HG-00852,Restaurante Gomes,Centro,Comercial,2021-02-28
+HG-00853,Mariana Rocha Oliveira,Sul,Residencial,2026-07-09
+HG-00854,Bruno Batista Fernandes,Centro,Residencial,2016-09-18
+HG-00855,Larissa Lopes Moreira,Sul,Residencial,2026-05-25
+HG-00856,Juliana Melo Vieira,Sul,Residencial,2013-04-16
+HG-00857,Mateus Lima Vieira,Sul,Residencial,2026-05-05
+HG-00858,Juliana Cardoso Vieira,Leste,Residencial,2016-04-14
+HG-00859,Thiago Duarte Correia,Norte,Residencial,2017-12-03
+HG-00860,Natália Nogueira Cardoso,Norte,Residencial,2026-03-18
+HG-00861,Natália Pereira Campos,Centro,Residencial,2015-03-24
+HG-00862,Padaria Duarte,Sul,Comercial,2010-12-20
+HG-00863,Larissa Ribeiro Freitas,Leste,Residencial,2019-07-26
+HG-00864,Patrícia Ribeiro Melo,Centro,Residencial,2011-12-24
+HG-00865,Otávio Nogueira Santana,Leste,Residencial,2014-12-01
+HG-00866,Bruno Dias Ramos,Sul,Residencial,2018-01-07
+HG-00867,Têxtil Almeida Ltda.,Leste,Industrial,2008-03-11
+HG-00868,Mateus Oliveira Ribeiro,Oeste,Residencial,2009-10-10
+HG-00869,Eduardo Campos Lima,Norte,Residencial,2018-08-09
+HG-00870,Hotel Barbosa,Norte,Comercial,2018-02-28
+HG-00871,Eduardo Barbosa Batista,Norte,Residencial,2009-04-15
+HG-00872,Paulo Carvalho Ramos,Centro,Residencial,2020-06-26
+HG-00873,Tatiane Lopes Ferreira,Sul,Residencial,2018-03-30
+HG-00874,Vanessa Farias Duarte,Oeste,Residencial,2015-04-23
+HG-00875,Diego Nogueira Ferreira,Sul,Residencial,2017-05-25
+HG-00876,Diego Vieira Carvalho,Sul,Residencial,2009-05-03
+HG-00877,Escola Municipal Andrade Fernandes,Oeste,Pública,2022-04-20
+HG-00878,Larissa Correia Mendes,Leste,Residencial,2013-08-23
+HG-00879,Igor Duarte Dias,Norte,Residencial,2021-08-04
+HG-00880,Restaurante Fernandes,Leste,Comercial,2025-09-12
+HG-00881,Beatriz Ferreira Campos,Leste,Residencial,2013-10-15
+HG-00882,Embalagens Cardoso Ltda.,Sul,Industrial,2025-09-18
+HG-00883,Rafael Duarte Ramos,Leste,Residencial,2019-12-30
+HG-00884,Leonardo Nogueira Mendes,Leste,Residencial,2025-04-26
+HG-00885,Têxtil Freitas Ltda.,Leste,Industrial,2021-09-27
+HG-00886,Renata Ribeiro Gomes,Norte,Residencial,2022-04-01
+HG-00887,Padaria Machado,Norte,Comercial,2025-10-02
+HG-00888,Rafael Costa Santana,Centro,Residencial,2026-10-11
+HG-00889,Carlos Oliveira Pereira,Centro,Residencial,2026-02-16
+HG-00890,Renata Campos Almeida,Leste,Residencial,2020-09-21
+HG-00891,Diego Duarte Correia,Sul,Residencial,2011-05-17
+HG-00892,Carlos Dias Nogueira,Norte,Residencial,2018-06-12
+HG-00893,Otávio Almeida Ribeiro,Sul,Residencial,2010-07-19
+HG-00894,Diego Farias Ramos,Norte,Residencial,2018-01-09
+HG-00895,Laticínios Duarte Ltda.,Centro,Industrial,2018-01-04
+HG-00896,Larissa Freitas Ramos,Norte,Residencial,2011-11-03
+HG-00897,Helena Batista Moreira,Leste,Residencial,2012-08-17
+HG-00898,Eduardo Gomes Barbosa,Leste,Residencial,2012-05-12
+HG-00899,Paulo Costa Martins,Centro,Residencial,2017-12-29
+HG-00900,Thiago Batista Farias,Norte,Residencial,2018-11-29
+HG-00901,Luciana Dias Mendes,Sul,Residencial,2009-09-15
+HG-00902,João Cardoso Nogueira,Centro,Residencial,2011-12-12
+HG-00903,Luciana Gomes Santana,Sul,Residencial,2014-05-27
+HG-00904,Beatriz Rocha Santana,Centro,Residencial,2026-05-01
+HG-00905,Diego Ferreira Fernandes,Sul,Residencial,2025-05-24
+HG-00906,Patrícia Almeida Mendes,Oeste,Residencial,2013-01-23
+HG-00907,Vanessa Lopes Melo,Norte,Residencial,2017-04-13
+HG-00908,Paulo Andrade Martins,Norte,Residencial,2020-01-29
+HG-00909,Rafael Ribeiro Ramos,Leste,Residencial,2017-08-02
+HG-00910,Rafael Barbosa Ribeiro,Oeste,Residencial,2012-06-09
+HG-00911,Marcelo Moreira Martins,Centro,Residencial,2025-02-07
+HG-00912,Camila Cardoso Vieira,Oeste,Residencial,2026-09-23
+HG-00913,Ana Fernandes Correia,Norte,Residencial,2025-03-21
+HG-00914,Beatriz Fernandes Vieira,Leste,Residencial,2019-01-25
+HG-00915,Leonardo Ferreira Teixeira,Leste,Residencial,2020-10-12
+HG-00916,Beatriz Freitas Cardoso,Norte,Residencial,2026-06-02
+HG-00917,Sílvia Ribeiro Costa,Centro,Residencial,2021-06-20
+HG-00918,Leonardo Andrade Batista,Norte,Residencial,2020-09-15
+HG-00919,Carlos Rocha Oliveira,Leste,Residencial,2008-04-15
+HG-00920,Isabela Gomes Freitas,Centro,Residencial,2012-05-01
+HG-00921,Ana Dias Nogueira,Centro,Residencial,2019-06-23
+HG-00922,Marcelo Cardoso Gomes,Norte,Residencial,2022-01-17
+HG-00923,Leonardo Gomes Barbosa,Sul,Residencial,2020-11-14
+HG-00924,Carlos Pereira Lopes,Sul,Residencial,2025-05-31
+HG-00925,Daniela Oliveira Martins,Norte,Residencial,2020-09-28
+HG-00926,Rafael Dias Teixeira,Sul,Residencial,2026-07-17
+HG-00927,Unidade de Saúde Almeida Teixeira,Norte,Pública,2025-07-25
+HG-00928,Leonardo Lima Nogueira,Leste,Residencial,2024-12-10
+HG-00929,Leonardo Martins Correia,Sul,Residencial,2026-06-25
+HG-00930,Renata Almeida Santana,Oeste,Residencial,2010-06-15
+HG-00931,Biblioteca Duarte Machado,Sul,Pública,2012-04-19
+HG-00932,Natália Moreira Andrade,Sul,Residencial,2019-02-12
+HG-00933,Vanessa Dias Ferreira,Oeste,Residencial,2010-09-22
+HG-00934,Camila Gomes Batista,Centro,Residencial,2023-03-05
+HG-00935,Eduardo Batista Barbosa,Leste,Residencial,2023-05-11
+HG-00936,Juliana Farias Cardoso,Oeste,Residencial,2022-01-10
+HG-00937,Natália Teixeira Barbosa,Norte,Residencial,2014-10-20
+HG-00938,Gabriel Lopes Dias,Norte,Residencial,2020-01-03
+HG-00939,Centro Comunitário Farias Machado,Sul,Pública,2017-02-09
+HG-00940,Vanessa Mendes Gomes,Norte,Residencial,2014-06-27
+HG-00941,João Gomes Dias,Centro,Residencial,2017-01-23
+HG-00942,Cerâmica Fernandes Ltda.,Norte,Industrial,2025-08-26
+HG-00943,Vanessa Batista Correia,Sul,Residencial,2010-09-03
+HG-00944,Vinícius Pereira Oliveira,Norte,Residencial,2023-03-07
+HG-00945,Igor Santana Carvalho,Norte,Residencial,2025-08-23
+HG-00946,Rafael Santana Rocha,Sul,Residencial,2015-12-01
+HG-00947,Vanessa Andrade Melo,Norte,Residencial,2013-03-19
+HG-00948,Bruno Mendes Machado,Leste,Residencial,2008-08-04
+HG-00949,Paulo Farias Teixeira,Centro,Residencial,2026-06-06
+HG-00950,Papelaria Martins,Sul,Comercial,2023-03-01
+HG-00951,Beatriz Almeida Farias,Oeste,Residencial,2010-01-30
+HG-00952,Natália Mendes Ferreira,Norte,Residencial,2018-09-10
+HG-00953,Isabela Barbosa Farias,Norte,Residencial,2016-04-19
+HG-00954,Hotel Dias,Oeste,Comercial,2017-08-13
+HG-00955,Têxtil Dias Ltda.,Sul,Industrial,2025-04-04
+HG-00956,Diego Barbosa Duarte,Oeste,Residencial,2018-06-10
+HG-00957,Embalagens Martins Ltda.,Norte,Industrial,2018-04-30
+HG-00958,Padaria Batista,Norte,Comercial,2015-06-01
+HG-00959,Igor Nogueira Pereira,Centro,Residencial,2013-08-30
+HG-00960,Hotel Fernandes,Leste,Comercial,2016-01-03
+HG-00961,Helena Carvalho Lima,Sul,Residencial,2024-07-09
+HG-00962,Sílvia Ferreira Oliveira,Norte,Residencial,2012-11-13
+HG-00963,Juliana Fernandes Almeida,Centro,Residencial,2011-08-17
+HG-00964,Mercado Ribeiro,Norte,Comercial,2024-10-04
+HG-00965,Escola Municipal Nogueira Fernandes,Centro,Pública,2017-07-25
+HG-00966,Unidade de Saúde Cardoso Duarte,Centro,Pública,2023-06-03
+HG-00967,Otávio Andrade Batista,Norte,Residencial,2011-05-16
+HG-00968,Carlos Fernandes Melo,Oeste,Residencial,2017-05-02
+HG-00969,Patrícia Andrade Machado,Norte,Residencial,2013-05-16
+HG-00970,Mercado Vieira,Centro,Comercial,2010-06-10
+HG-00971,Mariana Carvalho Moreira,Sul,Residencial,2022-06-30
+HG-00972,Leonardo Mendes Campos,Sul,Residencial,2018-02-10
+HG-00973,Eduardo Martins Freitas,Sul,Residencial,2026-01-13
+HG-00974,Laticínios Batista Ltda.,Norte,Industrial,2021-01-08
+HG-00975,Helena Fernandes Barbosa,Centro,Residencial,2015-04-30
+HG-00976,Marcelo Nogueira Fernandes,Sul,Residencial,2021-11-10
+HG-00977,Carlos Gomes Lima,Norte,Residencial,2013-06-25
+HG-00978,Mercado Almeida,Norte,Comercial,2017-06-27
+HG-00979,Farmácia Andrade,Centro,Comercial,2016-03-15
+HG-00980,Farmácia Ribeiro,Norte,Comercial,2012-12-06
+HG-00981,Tatiane Freitas Mendes,Centro,Residencial,2018-04-22
+HG-00982,Bruno Lima Teixeira,Sul,Residencial,2020-02-26
+HG-00983,Patrícia Gomes Teixeira,Sul,Residencial,2017-02-02
+HG-00984,Sílvia Barbosa Fernandes,Leste,Residencial,2026-02-18
+HG-00985,Otávio Moreira Carvalho,Centro,Residencial,2012-05-21
+HG-00986,Otávio Correia Teixeira,Norte,Residencial,2013-04-19
+HG-00987,Gabriel Nogueira Ferreira,Leste,Residencial,2014-07-27
+HG-00988,Cerâmica Melo Ltda.,Centro,Industrial,2019-10-12
+HG-00989,Daniela Carvalho Mendes,Sul,Residencial,2010-11-08
+HG-00990,Juliana Santana Nogueira,Leste,Residencial,2013-01-28
+HG-00991,Ana Carvalho Pereira,Centro,Residencial,2026-02-07
+HG-00992,João Almeida Andrade,Leste,Residencial,2017-02-03
+HG-00993,Daniela Gomes Correia,Norte,Residencial,2018-09-04
+HG-00994,Clínica Batista,Centro,Comercial,2014-01-28
+HG-00995,Bruno Santana Almeida,Norte,Residencial,2025-06-18
+HG-00996,Natália Batista Santana,Oeste,Residencial,2008-07-06
+HG-00997,Patrícia Ferreira Nogueira,Sul,Residencial,2022-09-03
+HG-00998,Metalúrgica Correia Ltda.,Leste,Industrial,2019-08-17
+HG-00999,Sílvia Freitas Rocha,Oeste,Residencial,2015-01-21
+HG-01000,Larissa Ribeiro Ramos,Norte,Residencial,2025-07-31
+HG-01001,Clínica Batista,Leste,Comercial,2017-12-30
+HG-01002,Eduardo Santana Nogueira,Leste,Residencial,2023-09-20
+HG-01003,Farmácia Costa,Centro,Comercial,2026-09-29
+HG-01004,Camila Lima Martins,Centro,Residencial,2019-06-11
+HG-01005,Gabriel Nogueira Cardoso,Centro,Residencial,2019-11-21
+HG-01006,Leonardo Mendes Campos,Leste,Residencial,2010-04-04
+HG-01007,Restaurante Costa,Oeste,Comercial,2024-09-13
+HG-01008,Cerâmica Melo Ltda.,Centro,Industrial,2018-02-17
+HG-01009,Helena Lopes Almeida,Centro,Residencial,2015-07-12
+HG-01010,Eduardo Nogueira Barbosa,Centro,Residencial,2013-02-28
+HG-01011,Renata Dias Batista,Leste,Residencial,2021-10-16
+HG-01012,Renata Almeida Santana,Centro,Residencial,2018-05-30
+HG-01013,João Pereira Ferreira,Leste,Residencial,2019-07-17
+HG-01014,Oficina Lima,Norte,Comercial,2013-09-28
+HG-01015,Mateus Mendes Dias,Oeste,Residencial,2019-06-05
+HG-01016,Vinícius Andrade Fernandes,Leste,Residencial,2013-11-12
+HG-01017,Eduardo Freitas Rocha,Leste,Residencial,2025-06-12
+HG-01018,Tatiane Mendes Batista,Norte,Residencial,2020-12-17
+HG-01019,Rafael Gomes Carvalho,Leste,Residencial,2014-08-20
+HG-01020,Paulo Farias Lopes,Oeste,Residencial,2018-01-15
+HG-01021,Natália Machado Farias,Norte,Residencial,2013-07-26
+HG-01022,Leonardo Vieira Correia,Leste,Residencial,2023-07-11
+HG-01023,Renata Ribeiro Cardoso,Norte,Residencial,2010-04-06
+HG-01024,Mercado Ferreira,Oeste,Comercial,2024-10-22
+HG-01025,Thiago Freitas Andrade,Centro,Residencial,2010-01-25
+HG-01026,Oficina Lopes,Leste,Comercial,2022-06-20
+HG-01027,Vanessa Batista Correia,Oeste,Residencial,2011-12-08
+HG-01028,Igor Correia Ramos,Centro,Residencial,2014-07-22
+HG-01029,Bruno Carvalho Fernandes,Centro,Residencial,2017-10-01
+HG-01030,Farmácia Fernandes,Sul,Comercial,2016-07-21
+HG-01031,Juliana Mendes Cardoso,Norte,Residencial,2011-01-02
+HG-01032,Juliana Teixeira Ramos,Leste,Residencial,2019-12-03
+HG-01033,Mateus Melo Batista,Centro,Residencial,2026-06-15
+HG-01034,Renata Mendes Cardoso,Sul,Residencial,2025-07-13
+HG-01035,Otávio Lima Mendes,Norte,Residencial,2016-05-01
+HG-01036,Hotel Lopes,Norte,Comercial,2021-12-04
+HG-01037,Larissa Costa Campos,Sul,Residencial,2024-11-28
+HG-01038,Oficina Dias,Centro,Comercial,2021-04-08
+HG-01039,Beatriz Martins Farias,Norte,Residencial,2014-08-29
+HG-01040,Bruno Rocha Duarte,Norte,Residencial,2017-04-14
+HG-01041,Vanessa Campos Costa,Leste,Residencial,2016-02-06
+HG-01042,Beatriz Lima Ferreira,Centro,Residencial,2026-04-15
+HG-01043,Beatriz Barbosa Mendes,Norte,Residencial,2021-10-03
+HG-01044,Carlos Fernandes Martins,Sul,Residencial,2020-02-17
+HG-01045,Carlos Santana Melo,Sul,Residencial,2018-08-29
+HG-01046,Patrícia Freitas Campos,Oeste,Residencial,2014-05-01
+HG-01047,Biblioteca Teixeira Oliveira,Sul,Pública,2012-11-24
+HG-01048,Têxtil Melo Ltda.,Oeste,Industrial,2016-10-06
+HG-01049,Camila Ferreira Almeida,Oeste,Residencial,2012-04-11
+HG-01050,Vanessa Santana Farias,Norte,Residencial,2020-10-09
+HG-01051,Sílvia Pereira Nogueira,Leste,Residencial,2010-07-08
+HG-01052,Juliana Cardoso Martins,Centro,Residencial,2009-07-14
+HG-01053,Camila Campos Rocha,Sul,Residencial,2012-01-12
+HG-01054,Thiago Ramos Oliveira,Leste,Residencial,2017-04-20
+HG-01055,Cerâmica Almeida Ltda.,Oeste,Industrial,2020-03-24
+HG-01056,Luciana Campos Fernandes,Norte,Residencial,2012-08-14
+HG-01057,Eduardo Teixeira Vieira,Norte,Residencial,2026-10-15
+HG-01058,Papelaria Oliveira,Norte,Comercial,2021-05-07
+HG-01059,Diego Dias Duarte,Centro,Residencial,2020-06-17
+HG-01060,Isabela Barbosa Ferreira,Sul,Residencial,2021-05-21
+HG-01061,Mateus Mendes Oliveira,Norte,Residencial,2025-03-26
+HG-01062,Clínica Fernandes,Centro,Comercial,2011-11-29
+HG-01063,Clínica Dias,Norte,Comercial,2022-09-22
+HG-01064,Fernanda Rocha Andrade,Norte,Residencial,2018-08-24
+HG-01065,Vanessa Correia Ramos,Sul,Residencial,2011-11-14
+HG-01066,Hotel Melo,Norte,Comercial,2018-12-07
+HG-01067,Helena Correia Ribeiro,Norte,Residencial,2016-01-26
+HG-01068,Camila Freitas Gomes,Centro,Residencial,2016-09-14
+HG-01069,Gabriel Ferreira Nogueira,Norte,Residencial,2015-10-29
+HG-01070,Daniela Nogueira Carvalho,Centro,Residencial,2013-08-21
+HG-01071,Tatiane Carvalho Gomes,Norte,Residencial,2022-08-03
+HG-01072,Farmácia Dias,Oeste,Comercial,2019-02-18
+HG-01073,Rodrigo Ferreira Batista,Sul,Residencial,2015-07-30
+HG-01074,João Ferreira Vieira,Leste,Residencial,2015-08-17
+HG-01075,Paulo Pereira Gomes,Sul,Residencial,2010-01-05
+HG-01076,Ana Costa Duarte,Leste,Residencial,2013-06-27
+HG-01077,Paulo Rocha Fernandes,Centro,Residencial,2008-12-12
+HG-01078,Clínica Oliveira,Norte,Comercial,2010-10-02
+HG-01079,Daniela Melo Cardoso,Sul,Residencial,2023-04-08
+HG-01080,Mateus Melo Batista,Centro,Residencial,2017-05-25
+HG-01081,Renata Gomes Carvalho,Leste,Residencial,2024-02-24
+HG-01082,Larissa Pereira Ferreira,Centro,Residencial,2011-08-14
+HG-01083,Larissa Fernandes Machado,Sul,Residencial,2021-09-14
+HG-01084,Fernanda Martins Melo,Centro,Residencial,2020-03-23
+HG-01085,Natália Teixeira Rocha,Oeste,Residencial,2014-11-16
+HG-01086,Unidade de Saúde Martins Correia,Centro,Pública,2026-03-12
+HG-01087,Papelaria Vieira,Norte,Comercial,2021-02-10
+HG-01088,Rodrigo Dias Pereira,Oeste,Residencial,2017-03-18
+HG-01089,Fernanda Cardoso Campos,Centro,Residencial,2012-07-09
+HG-01090,Diego Pereira Lopes,Norte,Residencial,2009-09-01
+HG-01091,Renata Batista Martins,Leste,Residencial,2025-05-15
+HG-01092,Gabriel Farias Dias,Centro,Residencial,2018-01-25
+HG-01093,Hotel Gomes,Centro,Comercial,2025-05-29
+HG-01094,Leonardo Oliveira Santana,Centro,Residencial,2013-10-27
+HG-01095,Igor Costa Dias,Leste,Residencial,2022-03-16
+HG-01096,João Carvalho Campos,Norte,Residencial,2024-11-09
+HG-01097,Eduardo Melo Moreira,Leste,Residencial,2026-07-20
+HG-01098,Isabela Farias Correia,Oeste,Residencial,2025-04-03
+HG-01099,Mercado Moreira,Sul,Comercial,2023-05-17
+HG-01100,João Ribeiro Machado,Sul,Residencial,2017-07-11
+HG-01101,Renata Pereira Nogueira,Leste,Residencial,2016-08-26
+HG-01102,Bruno Melo Pereira,Oeste,Residencial,2008-08-16
+HG-01103,Beatriz Rocha Santana,Centro,Residencial,2021-03-31
+HG-01104,Sílvia Mendes Cardoso,Norte,Residencial,2019-12-26
+HG-01105,Camila Andrade Vieira,Centro,Residencial,2012-07-28
+HG-01106,Igor Barbosa Correia,Sul,Residencial,2012-09-15
+HG-01107,Helena Carvalho Farias,Sul,Residencial,2016-07-29
+HG-01108,Rafael Almeida Lima,Centro,Residencial,2017-04-17
+HG-01109,Igor Martins Lima,Sul,Residencial,2021-07-18
+HG-01110,Restaurante Freitas,Leste,Comercial,2017-08-26
+HG-01111,Marcelo Cardoso Lima,Norte,Residencial,2021-01-01
+HG-01112,Restaurante Moreira,Leste,Comercial,2024-10-04
+HG-01113,Diego Pereira Melo,Sul,Residencial,2022-02-23
+HG-01114,Fernanda Freitas Ribeiro,Leste,Residencial,2017-08-15
+HG-01115,Thiago Andrade Mendes,Sul,Residencial,2021-06-26
+HG-01116,Leonardo Vieira Farias,Sul,Residencial,2013-03-11
+HG-01117,Metalúrgica Correia Ltda.,Oeste,Industrial,2018-04-27
+HG-01118,Escola Municipal Machado Rocha,Oeste,Pública,2021-03-02
+HG-01119,Farmácia Martins,Leste,Comercial,2026-03-01
+HG-01120,Carlos Almeida Lopes,Norte,Residencial,2014-01-26
+HG-01121,Biblioteca Nogueira Moreira,Oeste,Pública,2014-02-14
+HG-01122,Fernanda Ramos Gomes,Sul,Residencial,2012-08-11
+HG-01123,Papelaria Ribeiro,Centro,Comercial,2020-05-23
+HG-01124,Isabela Rocha Nogueira,Oeste,Residencial,2022-10-15
+HG-01125,Clínica Andrade,Leste,Comercial,2021-05-12
+HG-01126,Vinícius Gomes Moreira,Leste,Residencial,2011-03-13
+HG-01127,Thiago Nogueira Gomes,Norte,Residencial,2013-03-19
+HG-01128,Isabela Pereira Santana,Sul,Residencial,2008-03-17
+HG-01129,Juliana Dias Correia,Norte,Residencial,2025-04-03
+HG-01130,Clínica Barbosa,Oeste,Comercial,2014-02-11
+HG-01131,Patrícia Machado Mendes,Centro,Residencial,2025-02-16
+HG-01132,Isabela Ferreira Martins,Sul,Residencial,2020-09-07
+HG-01133,Vinícius Machado Batista,Centro,Residencial,2021-08-13
+HG-01134,João Lopes Batista,Centro,Residencial,2023-11-21
+HG-01135,Thiago Ferreira Teixeira,Sul,Residencial,2016-10-14
+HG-01136,Thiago Lopes Machado,Centro,Residencial,2012-03-20
+HG-01137,Mariana Martins Moreira,Sul,Residencial,2026-06-23
+HG-01138,Igor Machado Ribeiro,Sul,Residencial,2015-03-01
+HG-01139,Isabela Lopes Moreira,Leste,Residencial,2024-07-10
+HG-01140,Sílvia Freitas Martins,Centro,Residencial,2019-01-24
+HG-01141,Mateus Ferreira Lopes,Oeste,Residencial,2019-06-25
+HG-01142,Biblioteca Cardoso Ramos,Leste,Pública,2026-04-07
+HG-01143,Vinícius Ramos Fernandes,Norte,Residencial,2009-10-14
+HG-01144,Paulo Andrade Costa,Sul,Residencial,2022-09-22
+HG-01145,Helena Martins Barbosa,Sul,Residencial,2015-10-31
+HG-01146,Leonardo Ferreira Dias,Centro,Residencial,2015-10-30
+HG-01147,Carlos Ferreira Melo,Norte,Residencial,2014-03-06
+HG-01148,Marcelo Farias Lima,Centro,Residencial,2026-08-22
+HG-01149,Rodrigo Ramos Campos,Leste,Residencial,2022-01-14
+HG-01150,Vinícius Almeida Ramos,Norte,Residencial,2010-08-21
+HG-01151,Têxtil Melo Ltda.,Norte,Industrial,2010-10-31
+HG-01152,Luciana Campos Duarte,Norte,Residencial,2017-12-02
+HG-01153,Otávio Dias Farias,Sul,Residencial,2018-04-27
+HG-01154,Fernanda Santana Lima,Norte,Residencial,2013-03-15
+HG-01155,Mateus Ferreira Freitas,Sul,Residencial,2026-08-07
+HG-01156,Patrícia Freitas Teixeira,Oeste,Residencial,2023-02-07
+HG-01157,Fernanda Gomes Machado,Oeste,Residencial,2013-10-01
+HG-01158,Renata Martins Lima,Leste,Residencial,2020-09-20
+HG-01159,Clínica Nogueira,Norte,Comercial,2020-12-30
+HG-01160,Igor Carvalho Lopes,Centro,Residencial,2015-02-26
+HG-01161,Mateus Nogueira Campos,Sul,Residencial,2015-08-18
+HG-01162,Natália Cardoso Fernandes,Norte,Residencial,2016-10-12
+HG-01163,Escola Municipal Santana Teixeira,Norte,Pública,2020-03-20
+HG-01164,Bruno Oliveira Ribeiro,Norte,Residencial,2024-03-22
+HG-01165,Juliana Mendes Nogueira,Norte,Residencial,2023-07-17
+HG-01166,Oficina Mendes,Leste,Comercial,2023-06-25
+HG-01167,Bruno Campos Farias,Norte,Residencial,2025-12-22
+HG-01168,Camila Freitas Mendes,Oeste,Residencial,2010-01-29
+HG-01169,Marcelo Correia Machado,Centro,Residencial,2013-01-04
+HG-01170,Oficina Cardoso,Sul,Comercial,2014-09-07
+HG-01171,Mateus Ribeiro Barbosa,Leste,Residencial,2018-11-09
+HG-01172,Natália Teixeira Nogueira,Norte,Residencial,2021-11-19
+HG-01173,Sílvia Lima Duarte,Leste,Residencial,2026-01-01
+HG-01174,Ana Carvalho Ramos,Sul,Residencial,2019-09-10
+HG-01175,Isabela Fernandes Barbosa,Leste,Residencial,2019-12-10
+HG-01176,Juliana Cardoso Dias,Norte,Residencial,2011-06-06
+HG-01177,Diego Carvalho Costa,Sul,Residencial,2013-08-08
+HG-01178,Paulo Moreira Lima,Norte,Residencial,2013-09-10
+HG-01179,Rodrigo Vieira Oliveira,Leste,Residencial,2015-06-26
+HG-01180,João Dias Ramos,Oeste,Residencial,2011-06-11
+HG-01181,Eduardo Mendes Carvalho,Leste,Residencial,2012-08-10
+HG-01182,Clínica Fernandes,Leste,Comercial,2016-01-13
+HG-01183,Thiago Correia Lopes,Norte,Residencial,2022-06-26
+HG-01184,Otávio Melo Lima,Leste,Residencial,2017-10-29
+HG-01185,Larissa Machado Lima,Oeste,Residencial,2025-03-20
+HG-01186,Clínica Teixeira,Oeste,Comercial,2022-08-27
+HG-01187,Otávio Cardoso Ferreira,Oeste,Residencial,2022-08-08
+HG-01188,Vanessa Dias Andrade,Norte,Residencial,2014-02-16
+HG-01189,Helena Oliveira Almeida,Sul,Residencial,2010-04-18
+HG-01190,Clínica Batista,Sul,Comercial,2016-10-10
+HG-01191,Natália Correia Melo,Oeste,Residencial,2026-09-20
+HG-01192,Leonardo Farias Fernandes,Oeste,Residencial,2024-04-02
+HG-01193,Eduardo Lopes Freitas,Norte,Residencial,2022-03-15
+HG-01194,Oficina Machado,Oeste,Comercial,2024-06-22
+HG-01195,Leonardo Campos Machado,Norte,Residencial,2026-07-10
+HG-01196,Leonardo Gomes Dias,Leste,Residencial,2016-09-01
+HG-01197,Restaurante Martins,Oeste,Comercial,2017-11-19
+HG-01198,Otávio Duarte Martins,Sul,Residencial,2018-06-21
+HG-01199,Larissa Freitas Campos,Leste,Residencial,2019-12-07
+HG-01200,Bruno Correia Carvalho,Oeste,Residencial,2022-07-19

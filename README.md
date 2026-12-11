@@ -77,6 +77,13 @@ calculado a partir da categoria e do consumo. Para gerar os arquivos de novo, co
 .venv\Scripts\python scripts\gerar_demo.py
 ```
 
+## Painel no Power BI
+
+Depois do tratamento, os dados alimentam um painel comercial com três páginas: visão geral, inadimplência e
+qualidade dos dados. O arquivo e a explicação estão em [`powerbi/`](powerbi/README.md).
+
+[![Painel comercial da HidroGestão no Power BI](powerbi/imagens/visao-geral.jpg)](powerbi/README.md)
+
 ## Estrutura
 
 ```text
@@ -90,6 +97,7 @@ motor/              Regras, sem dependência da interface
   exportacao.py     Geração das planilhas
 interface/          Tema, componentes, gráficos e estado da sessão
 paginas/            As quatro páginas
+powerbi/            Painel, dados e scripts que o geram
 scripts/            Gerador da base demonstrativa
 tests/              Testes do motor e das páginas
 ```

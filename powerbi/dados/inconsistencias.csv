@@ -1,0 +1,73 @@
+Mes,Tipo,Quantidade
+2025-12-01,Valor ausente,44
+2025-12-01,Registro duplicado,19
+2025-12-01,Data inválida,12
+2025-12-01,Valor negativo indevido,14
+2025-12-01,Problema de formatação,65
+2025-12-01,Tipo de dado inconsistente,13
+2026-01-01,Valor ausente,43
+2026-01-01,Registro duplicado,19
+2026-01-01,Data inválida,12
+2026-01-01,Valor negativo indevido,14
+2026-01-01,Problema de formatação,63
+2026-01-01,Tipo de dado inconsistente,11
+2026-02-01,Valor ausente,40
+2026-02-01,Registro duplicado,19
+2026-02-01,Data inválida,12
+2026-02-01,Valor negativo indevido,13
+2026-02-01,Problema de formatação,62
+2026-02-01,Tipo de dado inconsistente,13
+2026-03-01,Valor ausente,43
+2026-03-01,Registro duplicado,19
+2026-03-01,Data inválida,12
+2026-03-01,Valor negativo indevido,14
+2026-03-01,Problema de formatação,64
+2026-03-01,Tipo de dado inconsistente,12
+2026-04-01,Valor ausente,38
+2026-04-01,Registro duplicado,16
+2026-04-01,Data inválida,12
+2026-04-01,Valor negativo indevido,12
+2026-04-01,Problema de formatação,57
+2026-04-01,Tipo de dado inconsistente,11
+2026-05-01,Valor ausente,34
+2026-05-01,Registro duplicado,18
+2026-05-01,Data inválida,10
+2026-05-01,Valor negativo indevido,12
+2026-05-01,Problema de formatação,49
+2026-05-01,Tipo de dado inconsistente,10
+2026-06-01,Valor ausente,34
+2026-06-01,Registro duplicado,14
+2026-06-01,Data inválida,11
+2026-06-01,Valor negativo indevido,10
+2026-06-01,Problema de formatação,43
+2026-06-01,Tipo de dado inconsistente,7
+2026-07-01,Valor ausente,35
+2026-07-01,Registro duplicado,14
+2026-07-01,Data inválida,7
+2026-07-01,Valor negativo indevido,14
+2026-07-01,Problema de formatação,46
+2026-07-01,Tipo de dado inconsistente,9
+2026-08-01,Valor ausente,29
+2026-08-01,Registro duplicado,13
+2026-08-01,Data inválida,6
+2026-08-01,Valor negativo indevido,11
+2026-08-01,Problema de formatação,37
+2026-08-01,Tipo de dado inconsistente,9
+2026-09-01,Valor ausente,18
+2026-09-01,Registro duplicado,9
+2026-09-01,Data inválida,7
+2026-09-01,Valor negativo indevido,8
+2026-09-01,Problema de formatação,33
+2026-09-01,Tipo de dado inconsistente,3
+2026-10-01,Valor ausente,23
+2026-10-01,Registro duplicado,5
+2026-10-01,Data inválida,5
+2026-10-01,Valor negativo indevido,6
+2026-10-01,Problema de formatação,31
+2026-10-01,Tipo de dado inconsistente,7
+2026-11-01,Valor ausente,19
+2026-11-01,Registro duplicado,5
+2026-11-01,Data inválida,5
+2026-11-01,Valor negativo indevido,5
+2026-11-01,Problema de formatação,23
+2026-11-01,Tipo de dado inconsistente,5
