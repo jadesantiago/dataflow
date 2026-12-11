@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
@@ -38,6 +39,7 @@ EXPLICACOES = {
 }
 TIPOS = tuple(EXPLICACOES)
 
+FUSO = ZoneInfo("America/Sao_Paulo")  # o servidor de hospedagem usa outro fuso
 LINHA_INTEIRA = "Linha inteira"
 COLUNAS_PROBLEMAS = ["Linha", "Coluna", "Tipo", "Valor encontrado", "Descrição", "Sugestão"]
 
@@ -88,7 +90,7 @@ def sugerir_regras(dados: pd.DataFrame, perfil: dict[str, pf.Coluna]) -> Regras:
 
 
 def analisar(base: Base, regras: Regras | None = None, agora: datetime | None = None) -> Resultado:
-    agora = agora or datetime.now()
+    agora = agora or datetime.now(FUSO).replace(tzinfo=None)
     perfil = pf.perfilar(base.dados)
     regras = regras or sugerir_regras(base.dados, perfil)
     coletor = _Coletor(base)

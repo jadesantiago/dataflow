@@ -4,6 +4,8 @@ Aplicação em Python que recebe planilhas Excel e CSV, localiza inconsistência
 tratada, com registro de tudo o que mudou. A interface é em português. Instalado localmente, nenhum arquivo
 sai do computador.
 
+**Demonstração online:** <https://dataflow-jadesantiago.streamlit.app>
+
 ## O problema
 
 Áreas administrativas recebem planilhas preenchidas por pessoas e sistemas diferentes. Conferir datas,
