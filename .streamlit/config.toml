@@ -1,0 +1,41 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin-wght-normal.woff2"
+style = "normal"
+weight = "100 900"
+
+[theme]
+base = "light"
+font = "Inter, 'Segoe UI', sans-serif"
+headingFont = "Inter, 'Segoe UI', sans-serif"
+primaryColor = "#244B49"
+# O fundo #F5F3EE da página é aplicado em interface/tema.css; aqui ficam as superfícies brancas.
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F3EE"
+textColor = "#202B33"
+borderColor = "#D9DED9"
+linkColor = "#244B49"
+baseRadius = "6px"
+buttonRadius = "6px"
+showWidgetBorder = true
+dataframeBorderColor = "#D9DED9"
+dataframeHeaderBackgroundColor = "#F5F3EE"
+dataframeHeaderTextColor = "#56626A"
+chartCategoricalColors = ["#244B49", "#B28C58", "#172B3A"]
+
+[theme.sidebar]
+backgroundColor = "#172B3A"
+secondaryBackgroundColor = "#21394A"
+textColor = "#E8ECEA"
+borderColor = "#2C4354"

@@ -1,0 +1,113 @@
+:root {
+  --navy: #172B3A;
+  --petroleo: #244B49;
+  --fundo: #F5F3EE;
+  --cinza: #D9DED9;
+  --dourado: #B28C58;
+  --texto: #202B33;
+  --apoio: #56626A;
+}
+
+[data-testid="stApp"] { background: var(--fundo); }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMainBlockContainer"] { max-width: 1240px; padding: 2.75rem 2.5rem 4rem; }
+
+/* Títulos */
+.df-titulo { margin: 0 0 .5rem; }
+.df-titulo h1 {
+  font-size: 1.75rem; font-weight: 600; letter-spacing: -.02em; line-height: 1.2;
+  color: var(--navy); margin: 0; padding: 0;
+}
+.df-titulo p { color: var(--apoio); font-size: .95rem; margin: .4rem 0 0; max-width: 68ch; }
+.df-secao h2 {
+  font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; color: var(--navy);
+  margin: 0; padding: 0; line-height: 1.35;
+}
+.df-secao p { color: var(--apoio); font-size: .875rem; margin: .2rem 0 0; max-width: 92ch; }
+
+/* Painéis */
+[class*="st-key-painel_"] {
+  background: #FFF; border: 1px solid var(--cinza); border-radius: 8px; padding: 1.35rem 1.5rem;
+}
+
+/* Indicadores */
+.df-indicadores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.df-indicadores.tres { grid-template-columns: repeat(3, 1fr); }
+.df-indicador {
+  background: #FFF; border: 1px solid var(--cinza); border-radius: 8px;
+  padding: 1.15rem 1.25rem 1.1rem; min-width: 0;
+}
+.df-indicador .rotulo { font-size: .875rem; color: var(--apoio); }
+.df-indicador .valor {
+  font-size: 2rem; font-weight: 600; letter-spacing: -.03em; line-height: 1.15;
+  color: var(--navy); margin: .45rem 0 .35rem; font-variant-numeric: tabular-nums;
+}
+.df-indicador .nota { font-size: .8125rem; color: var(--apoio); }
+.df-medidor { height: 4px; border-radius: 2px; background: var(--cinza); margin: .25rem 0 .6rem; }
+.df-medidor span { display: block; height: 100%; border-radius: 2px; background: var(--dourado); }
+
+/* Listas de definição (o Streamlit aplica recuo próprio) */
+.stHtml dl.df-registro, .stHtml dl.df-tipos { padding: 0; }
+.df-registro {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .9rem 1.5rem; margin: 0;
+}
+.df-registro dt { font-size: .8125rem; color: var(--apoio); font-weight: 400; }
+.df-registro dd { margin: .15rem 0 0; font-size: .9375rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+.df-registro dd.marcado { background: #F3E7D3; border-radius: 4px; padding: .1rem .4rem; width: fit-content; }
+.df-registro dd.vazio { color: var(--apoio); font-style: italic; }
+
+.df-tipos {
+  margin: 0; display: grid; grid-template-columns: minmax(170px, auto) 1fr; gap: .6rem 1.5rem; font-size: .875rem;
+}
+.df-tipos dt { font-weight: 550; color: var(--navy); }
+.df-tipos dd { margin: 0; color: var(--apoio); }
+
+/* Menu lateral */
+[data-testid="stSidebarHeader"] { height: 2.25rem; min-height: 0; margin: 0; }
+.df-marca { display: flex; align-items: center; gap: .7rem; padding: 0 .5rem 1.25rem; }
+.df-marca i {
+  flex: none; width: 26px; height: 24px; background:
+    linear-gradient(#E8ECEA, #E8ECEA) 0 0 / 15px 5px,
+    linear-gradient(var(--dourado), var(--dourado)) 0 50% / 26px 5px,
+    linear-gradient(#E8ECEA, #E8ECEA) 0 100% / 20px 5px;
+  background-repeat: no-repeat;
+}
+.df-marca strong {
+  display: block; font-size: 1.125rem; font-weight: 600; letter-spacing: -.02em; color: #FFF; line-height: 1.2;
+}
+.df-marca span { font-size: .78rem; color: #A9B7BD; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a { padding: .5rem .75rem; border-radius: 6px; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a p { font-size: .9375rem; color: #C6D0D3; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a [data-testid="stIconMaterial"] { color: #93A5AC; font-size: 1.2rem; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover { background: #1F3646; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] { background: #294252; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] p { color: #FFF; font-weight: 550; }
+[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] [data-testid="stIconMaterial"] { color: #D3B483; }
+.df-em-uso {
+  border-top: 1px solid #2C4354; margin-top: 1rem; padding: 1.1rem .75rem 0; font-size: .8125rem; color: #A9B7BD;
+}
+.df-em-uso strong {
+  display: block; color: #E8ECEA; font-weight: 500; font-size: .875rem; margin: .2rem 0; overflow-wrap: anywhere;
+}
+
+[data-testid="stFileUploaderDropzone"] { background: var(--fundo); border: 1px dashed #AEB9B4; padding: 1.4rem; }
+.stButton button p, .stDownloadButton button p { font-weight: 500; }
+
+@media (max-width: 1100px) {
+  [data-testid="stMainBlockContainer"] { padding: 3.75rem 1.5rem 3rem; }
+  .df-indicadores { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] { padding: 3.75rem 1rem 2rem; }
+  .df-indicadores, .df-indicadores.tres { grid-template-columns: 1fr; }
+  .df-tipos { grid-template-columns: 1fr; gap: .1rem; }
+  .df-tipos dd { margin-bottom: .7rem; }
+}
+
+/* O Streamlit não permite traduzir os textos internos do envio de arquivos */
+[data-testid="stFileUploaderDropzone"] button p { font-size: 0; }
+[data-testid="stFileUploaderDropzone"] button p::after { content: "Selecionar arquivo"; font-size: .875rem; }
+[data-testid="stFileUploaderDropzoneInstructions"] span { font-size: 0; }
+[data-testid="stFileUploaderDropzoneInstructions"] span::after {
+  content: "ou arraste para esta área. XLSX, XLSM ou CSV, até 50 MB."; font-size: .875rem; color: var(--apoio);
+}
